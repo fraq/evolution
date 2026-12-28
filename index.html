@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evolution · Остеометрия</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#153237;font:15px/1.48 system-ui,sans-serif}
+main,header{width:min(1180px,94%);margin:auto}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{height:74px;border-bottom:1px solid #c9d2cd}strong{font-size:21px;letter-spacing:-.7px}small,.tag{font:12px/1.5 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase}
+h1,h2,p{margin:0}h1{font:clamp(32px,4.1vw,56px)/1.1 Georgia,serif;letter-spacing:-.035em;margin:28px 0 10px}h2{font-size:19px;letter-spacing:-.45px;margin-bottom:12px}p{color:#516667;margin:8px 0}
+.grid{display:grid;grid-template-columns:1.28fr 1fr .94fr;gap:14px;margin:24px 0 14px}
+section{padding:21px;background:#fffefa;border:1px solid #dfe1da;border-radius:16px;min-width:0}
+button,.button,input,select{font:inherit;color:inherit;border:1px solid #cbd6d1;padding:8px 12px;border-radius:8px;background:transparent;cursor:pointer;max-width:100%}
+button:hover,.button:hover{border-color:#168378}button:disabled{opacity:.5;cursor:default}.primary{background:#166a61;color:white;border:1px solid transparent}
+#photo{display:block;width:100%;margin:12px 0;aspect-ratio:1.52;background:#eeeee7;border-radius:9px;cursor:crosshair;touch-action:manipulation}
+#mm{width:88px}#motion{width:100%;display:block}input[type=range]{width:100%;accent-color:#69ded0}
+.dark{background:#102b30;color:white}.dark p{color:#b4d2cc}.dark button{color:#69ded0;border:1px solid #436166;padding:5px 10px}
+.label{font-size:13px;color:#516667}#estimate{font:46px/1.3 Georgia,serif;color:#09675e}hr{border:none;border-top:1px solid #dee5df;margin:16px 0}.size{font:bold 23px/1.5 system-ui;color:#a75020}#check{background:#edf4ee;padding:14px;border-radius:10px;margin-top:15px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #e1e6e1;padding:10px 6px}th:first-child,td:first-child{text-align:left}th{font-weight:500;color:#536969}.scroll{overflow:auto}#results{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;margin-bottom:32px}
+a{color:#10665d}summary{cursor:pointer;margin:14px 0}#warn{color:#99401e}#instructions{min-height:44px}
+@media(max-width:940px){.grid{grid-template-columns:1fr 1fr}.dark{grid-column:1/-1}#motion{max-width:320px;margin:auto}#results{display:block}}
+@media(max-width:650px){.grid{display:block}section{margin-bottom:14px;padding:16px}header{height:60px}small{font-size:10px}th,td{font-size:13px}}
+</style>
+<header><strong>◈ Evolution</strong><small>Лаборатория &nbsp; / &nbsp; 01</small></header>
+<main><h1>Что можно узнать по одной кости?</h1>
+<p>Оцениваем длину большеберцовой кости по бедренной. Сравниваем прогноз с измерением, скрытым при обучении.</p>
+<div class="grid">
+<section><h2>01 &nbsp; Измерение бедра</h2>
+<div class="row"><button id="upload" class="primary">Открыть фото</button><input id="file" type="file" accept="image/png,image/jpeg,image/webp" hidden><select id="example" aria-label="Контрольный образец"></select></div>
+<canvas id="photo" width="912" height="600" aria-label="Изображение и точки измерения"></canvas>
+<div class="row"><button id="undo">Отменить точку</button><button id="reset">Разметить заново</button></div>
+<p id="instructions"></p>
+<div class="row"><label><input id="scaled" type="checkbox" checked> Есть масштаб</label><label>Эталон <input id="mm" type="number" value="100" step="any" min="0.01"> мм</label></div>
+<hr><span id="origin" class="label"></span><p class="label">Фото остаётся в браузере. Нужна целая кость, снятая сверху, и линейка в той же плоскости.</p>
+</section>
+<section aria-live="polite"><h2>02 &nbsp; Реконструкция</h2>
+<div class="label">Бедренная кость · проекция</div><div class="size" id="observed"></div><hr>
+<div class="label">Большеберцовая кость · регрессия</div><div id="estimate"></div>
+<p id="range"></p><p id="warn"></p>
+<div id="alternate"></div>
+<div id="check"></div><p class="label" id="modelNote"></p>
+</section>
+<section class="dark"><div class="row"><h2>03 &nbsp; Схема шага</h2><button id="play">Пуск</button></div>
+<canvas id="motion" width="800" height="920"></canvas>
+<input type="range" min="0" max="1000" value="110" id="phase" aria-label="Фаза шага">
+<div class="row"><span style="color:#ffad70">● Бедро</span><span style="color:#69ded0">● Голень</span></div>
+<p>Углы заданы вручную. Длины костей условно заменяют длины сегментов. Походка человека неизвестна.</p></section>
+</div>
+<section id="results"><div class="scroll"><h2>Проверка на 19 взрослых</h2><p>Каждый раз обучаемся на 18 людях и прогнозируем результат для оставшегося. Все ошибки в мм.</p>
+<table><thead><tr><th>Метод</th><th>Средняя |ошибка|</th><th>RMSE</th><th>Максимум |ошибки|</th></tr></thead><tbody id="metrics"></tbody></table>
+<details><summary>Все контрольные прогнозы</summary><table><thead><tr><th>ID</th><th>Бедро</th><th>Голень</th><th>Прогноз¹</th><th>Ошибка¹</th></tr></thead><tbody id="all"></tbody></table>¹ Линейная регрессия. Ошибка со знаком.</details>
+</div><div><h2>Что означают эти числа</h2><p>Проверены опубликованные длины костей из одного позднеримского могильника. Точность измерения реальных фото пока неизвестна.</p>
+<p id="coverage"></p><a href="DATA.md">Происхождение данных</a> · <a href="benchmark.json" download>Результаты JSON</a></div></section>
+</main><script src="sample.js"></script><script src="model.js"></script><script src="motion.js"></script><script src="ui.js"></script></html>
