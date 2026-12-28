@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evolution · Форма бедренной кости</title>
+  <style>
+    *{box-sizing:border-box}
+    :root{color:#153237;background:#f4f3ed;font:15px/1.48 system-ui,sans-serif;--muted:#516667;--border:#dfe1da;--front:#356d68;--truth:#24434a;--prediction:#0b8d7b;--baseline:#ac5536}
+    body{margin:0} main,header{width:min(1180px,94%);margin:auto} header,.group{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{min-height:74px;border-bottom:1px solid #c9d2cd} header strong{font-size:21px;letter-spacing:-.7px} a{color:#10665d} a:hover{text-decoration-thickness:2px}
+    h1,h2,p{margin:0} h1{font:clamp(35px,5vw,62px)/1.07 Georgia,serif;letter-spacing:-.042em;margin:28px 0 11px} h2{font-size:19px;letter-spacing:-.45px} p{color:var(--muted);margin:7px 0}
+    .intro{max-width:740px}.toolbar{margin:22px 0 14px;padding:13px 15px;border-block:1px solid #c9d2cd}.toolbar label{font-weight:650}.toolbar select{margin-inline-start:8px}
+    button,select{font:inherit;color:inherit;border:1px solid #cbd6d1;padding:7px 10px;border-radius:8px;background:transparent;cursor:pointer} button:hover,select:hover{border-color:#168378} :is(a,button,select,input,canvas):focus-visible{outline:2px solid #1d9a83;outline-offset:3px}
+    .readings{display:flex;flex-wrap:wrap;gap:10px 24px;margin:0;font-variant-numeric:tabular-nums}.readings div{display:flex;align-items:baseline;gap:6px}.readings dt{font-size:13px;color:var(--muted)}.readings dd{margin:0;font-weight:650;white-space:nowrap}
+    .grid{display:grid;grid-template-columns:0.76fr 1.17fr 1fr;gap:14px;align-items:stretch;margin-bottom:32px}.card{padding:18px;border:1px solid var(--border);border-radius:16px;background:#fffefa;min-width:0}.card p{font-size:13px}
+    .plot{width:100%;height:auto;max-height:430px;display:block;margin:7px auto 0}.plot text{fill:#637574;font:10px system-ui,sans-serif}.plot .gridline{stroke:#dbe4dd;stroke-width:1}.plot .axis{stroke:#acbdb4;stroke-width:1}.plot .outline{stroke-linejoin:round;stroke-linecap:round}
+    .legend{display:flex;flex-wrap:wrap;column-gap:13px;row-gap:5px;margin:6px 0 13px}.legend label,.legend span{display:inline-flex;align-items:center;gap:5px;font-size:12px;white-space:nowrap}.legend input{margin:0;accent-color:#166a61}.mark{width:14px;height:0;border-top:2px solid currentColor}.mark.truth{color:var(--truth)}.mark.prediction{color:var(--prediction)}.mark.baseline{color:var(--baseline);border-top-style:dashed}
+    table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}th,td{text-align:right;border-top:1px solid #e1e6e1;padding:7px 2px 6px}th:first-child{text-align:left;font-weight:500;white-space:nowrap}thead th{font-weight:500;color:var(--muted)}tbody td:nth-child(2){font-weight:700}#mae-pred{color:var(--prediction)}#mae-base{color:var(--baseline)}
+    .dark{background:#102b30;color:#f5ebd7;border-color:#102b30}.dark p{color:#b4d2cc}.dark button{color:#c1ede2;border-color:#486965;padding:4px 8px;font-size:12px}.dark button:hover{border-color:#96ccc0}.dark canvas{display:block;width:100%;aspect-ratio:280/410;background:radial-gradient(ellipse at 50% 45%,#23484a,#102b30 72%);border-radius:8px;cursor:grab;touch-action:none;margin-top:8px}.dark canvas[data-dragging]{cursor:grabbing}
+    .status{padding:14px;background:#fffefa;border:1px solid var(--border);border-radius:10px}
+    @media(max-width:940px){.grid{grid-template-columns:0.84fr 1.16fr}.dark{grid-column:1/-1}.dark canvas{max-width:310px;margin-inline:auto}}
+    @media(max-width:580px){main,header{width:92%}header{min-height:58px}.grid{grid-template-columns:1fr}.card{padding:15px}.plot{max-height:385px}.dark{grid-column:auto}.toolbar{align-items:flex-start;padding-inline:0}.readings div{display:block}.readings{gap:9px 16px}.dark canvas{max-width:270px}}
+  </style>
+</head>
+<body>
+  <header><strong>◈ Evolution</strong><a href="index.html">Оценка длины кости</a></header>
+  <main>
+    <h1>Форма бедренной кости</h1>
+    <p class="intro">По фронтальному контуру прогнозируем боковой. Сравниваем результат с измеренным боковым контуром и с моделью, которая учитывает только длину бедра.</p>
+    <p class="status" id="status" role="status" hidden></p>
+    <div id="experiment-content" hidden>
+      <div class="group toolbar">
+        <label for="case">Образец <select id="case"></select></label>
+        <dl class="readings" aria-live="polite">
+          <div><dt>Бедро по оси КТ</dt><dd id="femur"></dd></div>
+          <div><dt>Голень по оси КТ</dt><dd id="tibia"></dd></div>
+          <div><dt>Голень · прогноз</dt><dd id="tibia-pred"></dd></div>
+        </dl>
+      </div>
+      <div class="grid">
+        <section class="card" aria-labelledby="front-heading">
+          <h2 id="front-heading">Фронтальный контур</h2>
+          <p>Проекция правой кости из КТ</p>
+          <svg id="front-plot" class="plot" viewBox="0 0 244 400" role="img" aria-label="Измеренный фронтальный контур бедренной кости с масштабом в миллиметрах"></svg>
+          <h2>Перекрытие объёмов</h2>
+          <p id="iou"></p>
+          <p>IoU равен 1 при полном совпадении с объёмом на КТ и 0 без пересечения. В обоих вариантах известен фронтальный контур.</p>
+        </section>
+        <section class="card" aria-labelledby="side-heading">
+          <h2 id="side-heading">Боковой контур</h2>
+          <p>Измерение и два прогноза в одном масштабе</p>
+          <svg id="side-plot" class="plot" viewBox="0 0 244 400" role="img" aria-label="Сравнение измеренного и прогнозируемых боковых контуров в миллиметрах"></svg>
+          <div class="legend">
+            <span><i class="mark truth"></i> Измеренный</span>
+            <label><input id="pred-visible" type="checkbox" checked><i class="mark prediction"></i> По форме</label>
+            <label><input id="base-visible" type="checkbox" checked><i class="mark baseline"></i> По длине</label>
+          </div>
+          <table aria-label="Средняя абсолютная ошибка границ, в миллиметрах">
+            <thead><tr><th scope="col">Ошибка, мм</th><th scope="col">Обе</th><th scope="col">Левая</th><th scope="col">Правая</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">По форме</th><td id="mae-pred"></td><td id="mae-pred-left"></td><td id="mae-pred-right"></td></tr>
+              <tr><th scope="row">По длине</th><td id="mae-base"></td><td id="mae-base-left"></td><td id="mae-base-right"></td></tr>
+            </tbody>
+          </table>
+          <p>Среднее абсолютное отклонение по сечениям.</p>
+        </section>
+        <section class="card dark" aria-labelledby="mesh-heading">
+          <div class="group"><h2 id="mesh-heading">Объёмная схема</h2><button id="reset-view" type="button">Сбросить вид</button></div>
+          <p>Эллиптические сечения по фронтальному измерению и боковому прогнозу</p>
+          <canvas id="mesh" width="560" height="820" tabindex="0" aria-label="Объёмная схема бедренной кости. Для вращения перетаскивайте указателем или используйте клавиши со стрелками." aria-describedby="mesh-controls"></canvas><button type="button" id="export-obj">Скачать OBJ</button>
+          <p id="mesh-controls">Перетащите схему или используйте клавиши со стрелками.</p>
+        </section>
+      </div>
+    </div>
+  <p>20 человек · каждый прогноз получен по 19 другим людям. Показана регуляризованная линейная модель. Размеры по вертикальной оси КТ зависят от позы. Это проверка на проекциях, полученных из сеток, без реальных фотографий.</p>
+    <p>Контуры и схемы адаптированы из <a href="https://doi.org/10.5281/zenodo.8316730">VSD, M. C. M. Fischer</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://github.com/fraq/evolution/blob/main/SHAPE.md">Методика и результаты</a></p>
+  </main>
+  <script src="shape-data.js" defer></script>
+  <script src="overlap.js" defer></script>
+  <script src="viewer.js" defer></script>
+</body>
+</html>
