@@ -1,0 +1,54 @@
+name: Publish Evolution to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Stage browser files and license notices
+        shell: bash
+        run: |
+          mkdir -p _site/lab/vendor _site/photos
+          cp index.html sample.js model.js motion.js ui.js _site/
+          cp shape.html shape-data.js overlap.js viewer.js _site/
+          cp lab/{index.html,lab.css,app.js,scene.js,inference.js} _site/lab/
+          cp lab/{atlas,demo,cases,truth,body,walk}.js _site/lab/
+          cp lab/vendor/{three.min.js,*-LICENSE.txt} _site/lab/vendor/
+          cp photos/segment.js _site/photos/
+          # Keep the older demo's links working without publishing the research files.
+          sed -i \
+            -e 's|href="DATA.md"|href="https://github.com/fraq/evolution/blob/main/DATA.md"|g' \
+            -e 's|href="benchmark.json"|href="https://raw.githubusercontent.com/fraq/evolution/main/benchmark.json"|g' \
+            _site/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}lab/
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
