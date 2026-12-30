@@ -6,7 +6,7 @@ from shape import ROOT, N
 from mask import load_cases
 
 
-def slices(mesh):
+def slices(mesh, return_origin=False):
     v = mesh['vertices']
     triangles = v[mesh['faces'].astype(int)-1]
     low, high = triangles[:,:,2].min(1), triangles[:,:,2].max(1)
@@ -21,7 +21,8 @@ def slices(mesh):
         cuts.append(xy.reshape(-1,2,2))
     bounds = np.array([[s.min((0,1)),s.max((0,1))] for s in cuts])
     origin = bounds.mean((0,1))
-    return [s-origin for s in cuts]
+    result = [s-origin for s in cuts]
+    return (result, origin) if return_origin else result
 
 
 def inside(segments,x,y):

@@ -1,0 +1,4 @@
+-r requirements-shape.txt
+opencv-python-headless==5.1.0.95
+mujoco==4.2.0
+fast-simplification==0.2.0
