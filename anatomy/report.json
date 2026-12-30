@@ -1,0 +1,3357 @@
+{
+  "source": "Adapted outlines and dimensions from Maximilian C. M. Fischer, VSDFullBodyBoneModels https://doi.org/10.5281/zenodo.8316730 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "n": 20,
+  "ids": [
+    "002",
+    "006",
+    "010",
+    "014",
+    "015",
+    "016",
+    "017",
+    "019",
+    "023",
+    "z001",
+    "z004",
+    "z009",
+    "z019",
+    "z023",
+    "z027",
+    "z035",
+    "z042",
+    "z046",
+    "z056",
+    "z062"
+  ],
+  "keys": [
+    "hip_width",
+    "pelvis_width",
+    "thigh",
+    "shank",
+    "femur_l",
+    "tibia_r",
+    "tibia_l",
+    "fibula_r",
+    "calcaneus_r",
+    "talus_r",
+    "patella_r"
+  ],
+  "landmarks": [
+    {
+      "id": "z001",
+      "side": "L",
+      "n": 20,
+      "errors": {
+        "hip": 0.44743790418373897,
+        "knee": 2.29474168854756,
+        "epicondyle_lateral": 2.326282304741504,
+        "epicondyle_medial": 6.280192469304864
+      },
+      "median_manual_distance": {
+        "hip": 0.4383885981629778,
+        "knee": 2.6247058012238167,
+        "epicondyle_lateral": 3.010552873892953,
+        "epicondyle_medial": 4.271184223484443
+      }
+    },
+    {
+      "id": "z009",
+      "side": "R",
+      "n": 20,
+      "errors": {
+        "hip": 0.4306826359022008,
+        "knee": 0.7081361755025515,
+        "epicondyle_lateral": 3.55802145564405,
+        "epicondyle_medial": 4.339092369655005
+      },
+      "median_manual_distance": {
+        "hip": 0.35300058168538984,
+        "knee": 2.7990099692664168,
+        "epicondyle_lateral": 2.0160049992370124,
+        "epicondyle_medial": 5.023669259928495
+      }
+    },
+    {
+      "id": "z019",
+      "side": "R",
+      "n": 20,
+      "errors": {
+        "hip": 0.3966218383927652,
+        "knee": 2.12977436843051,
+        "epicondyle_lateral": 3.7895098324979175,
+        "epicondyle_medial": 6.315336755060083
+      },
+      "median_manual_distance": {
+        "hip": 0.4151820400421803,
+        "knee": 2.91108627395348,
+        "epicondyle_lateral": 2.23416722602701,
+        "epicondyle_medial": 5.448134708350773
+      }
+    },
+    {
+      "id": "z023",
+      "side": "L",
+      "n": 20,
+      "errors": {
+        "hip": 0.38708535378688597,
+        "knee": 2.888700977557313,
+        "epicondyle_lateral": 11.546328698134019,
+        "epicondyle_medial": 6.691812053474767
+      },
+      "median_manual_distance": {
+        "hip": 0.2541371809743768,
+        "knee": 2.847665533201722,
+        "epicondyle_lateral": 1.8642724049131503,
+        "epicondyle_medial": 5.1397870814879365
+      }
+    },
+    {
+      "id": "z027",
+      "side": "L",
+      "n": 20,
+      "errors": {
+        "hip": 0.3078271064917191,
+        "knee": 0.8651415896490776,
+        "epicondyle_lateral": 6.215567359045138,
+        "epicondyle_medial": 7.543548854821944
+      },
+      "median_manual_distance": {
+        "hip": 0.4157085949692519,
+        "knee": 3.2177331794905797,
+        "epicondyle_lateral": 2.5659330906447737,
+        "epicondyle_medial": 4.533891338432848
+      }
+    },
+    {
+      "id": "z035",
+      "side": "R",
+      "n": 20,
+      "errors": {
+        "hip": 0.9252889525157431,
+        "knee": 1.1572954005688134,
+        "epicondyle_lateral": 3.2319894404598934,
+        "epicondyle_medial": 4.995525824104893
+      },
+      "median_manual_distance": {
+        "hip": 0.46398318255587423,
+        "knee": 2.7290536542129864,
+        "epicondyle_lateral": 2.1872189539585074,
+        "epicondyle_medial": 3.8562982875626206
+      }
+    },
+    {
+      "id": "z042",
+      "side": "R",
+      "n": 20,
+      "errors": {
+        "hip": 0.4198327379731392,
+        "knee": 4.451471805270135,
+        "epicondyle_lateral": 5.193426026497641,
+        "epicondyle_medial": 10.408550334123941
+      },
+      "median_manual_distance": {
+        "hip": 0.24920287458284274,
+        "knee": 2.7589435971136584,
+        "epicondyle_lateral": 2.856902001232073,
+        "epicondyle_medial": 3.327987719043848
+      }
+    },
+    {
+      "id": "z046",
+      "side": "L",
+      "n": 20,
+      "errors": {
+        "hip": 0.4018387731165103,
+        "knee": 1.1564283929233963,
+        "epicondyle_lateral": 2.2820978018434572,
+        "epicondyle_medial": 3.8874212331114544
+      },
+      "median_manual_distance": {
+        "hip": 0.41241353110200474,
+        "knee": 3.2617135848273713,
+        "epicondyle_lateral": 2.128572337736427,
+        "epicondyle_medial": 5.439763918756206
+      }
+    },
+    {
+      "id": "z056",
+      "side": "L",
+      "n": 20,
+      "errors": {
+        "hip": 0.6464549794038504,
+        "knee": 3.602355232746021,
+        "epicondyle_lateral": 6.52141775896352,
+        "epicondyle_medial": 5.245735061925474
+      },
+      "median_manual_distance": {
+        "hip": 0.34708942799985465,
+        "knee": 3.1931818410992703,
+        "epicondyle_lateral": 3.8432748842003623,
+        "epicondyle_medial": 4.17796201122705
+      }
+    },
+    {
+      "id": "z062",
+      "side": "R",
+      "n": 20,
+      "errors": {
+        "hip": 0.1590450640283564,
+        "knee": 8.936626249899014,
+        "epicondyle_lateral": 3.863580423936566,
+        "epicondyle_medial": 21.347887401559422
+      },
+      "median_manual_distance": {
+        "hip": 0.2318545478504443,
+        "knee": 2.800036749983253,
+        "epicondyle_lateral": 2.008375883727051,
+        "epicondyle_medial": 4.2712584378456935
+      }
+    }
+  ],
+  "crps_gain": {
+    "mm": {
+      "hip_width": {
+        "gain": -1.234272229421195,
+        "wins": 4,
+        "resample95": [
+          -3.1762566960038474,
+          -0.0687596714319249
+        ]
+      },
+      "pelvis_width": {
+        "gain": 1.0094500223115,
+        "wins": 12,
+        "resample95": [
+          0.06112626836788195,
+          2.328511720253846
+        ]
+      },
+      "thigh": {
+        "gain": 0.29441250326938406,
+        "wins": 10,
+        "resample95": [
+          -0.34103081897604554,
+          1.1652135516720021
+        ]
+      },
+      "shank": {
+        "gain": 0.787674807040436,
+        "wins": 12,
+        "resample95": [
+          -0.24706027858889495,
+          2.2454880811756723
+        ]
+      },
+      "femur_l": {
+        "gain": 0.2801345131995399,
+        "wins": 7,
+        "resample95": [
+          -0.5331260624806895,
+          1.297105803464172
+        ]
+      },
+      "tibia_r": {
+        "gain": 0.24445869973078263,
+        "wins": 14,
+        "resample95": [
+          -0.3116344857980139,
+          0.7732644488673079
+        ]
+      },
+      "tibia_l": {
+        "gain": 0.1227160282351584,
+        "wins": 13,
+        "resample95": [
+          -0.3295265316155533,
+          0.6586614479004284
+        ]
+      },
+      "fibula_r": {
+        "gain": 0.09399509729422335,
+        "wins": 8,
+        "resample95": [
+          -0.5152746140350878,
+          0.9516320273383397
+        ]
+      },
+      "calcaneus_r": {
+        "gain": 0.0782061566329697,
+        "wins": 13,
+        "resample95": [
+          -0.02497240402820636,
+          0.17653933512176
+        ]
+      },
+      "talus_r": {
+        "gain": 0.14730008500939556,
+        "wins": 11,
+        "resample95": [
+          0.02698105132867071,
+          0.27381724627867116
+        ]
+      },
+      "patella_r": {
+        "gain": 0.14354037727202132,
+        "wins": 13,
+        "resample95": [
+          0.003983453955207336,
+          0.28470498794137944
+        ]
+      }
+    },
+    "ratio": {
+      "hip_width": {
+        "gain": -0.0006239379498633359,
+        "wins": 6,
+        "resample95": [
+          -0.0013619002038433563,
+          7.361479330472461e-05
+        ]
+      },
+      "pelvis_width": {
+        "gain": 0.0003332625476959016,
+        "wins": 9,
+        "resample95": [
+          -0.0012964151688570759,
+          0.002167435619028905
+        ]
+      },
+      "thigh": {
+        "gain": 0.0006690591696719845,
+        "wins": 11,
+        "resample95": [
+          -0.0007413345295369904,
+          0.002576579588844177
+        ]
+      },
+      "shank": {
+        "gain": 0.0017450165360133369,
+        "wins": 11,
+        "resample95": [
+          -0.00046580280300987677,
+          0.005137713824765265
+        ]
+      },
+      "femur_l": {
+        "gain": 0.00022428486136892855,
+        "wins": 8,
+        "resample95": [
+          -0.0008868011258258857,
+          0.0015942110895124332
+        ]
+      },
+      "tibia_r": {
+        "gain": 0.0004500230629988779,
+        "wins": 13,
+        "resample95": [
+          -0.0007707514898059995,
+          0.0016743468811765579
+        ]
+      },
+      "tibia_l": {
+        "gain": 0.0003642550229952145,
+        "wins": 12,
+        "resample95": [
+          -0.0006296603053679553,
+          0.001559057889146953
+        ]
+      },
+      "fibula_r": {
+        "gain": 0.00034850782806255967,
+        "wins": 10,
+        "resample95": [
+          -0.000994024085086743,
+          0.0021834274989182534
+        ]
+      },
+      "calcaneus_r": {
+        "gain": -2.7338142298174994e-05,
+        "wins": 10,
+        "resample95": [
+          -0.0006069364395891931,
+          0.00046416704633090415
+        ]
+      },
+      "talus_r": {
+        "gain": 0.00034653085262296236,
+        "wins": 14,
+        "resample95": [
+          9.904520726219059e-05,
+          0.0006024897372163497
+        ]
+      },
+      "patella_r": {
+        "gain": 0.0002890126108563449,
+        "wins": 13,
+        "resample95": [
+          -3.4255051707973525e-05,
+          0.0006100576361392332
+        ]
+      }
+    }
+  },
+  "energy": {
+    "mm": {
+      "mean": 2.4059614506517653,
+      "ratio": 1.9428713793961,
+      "linear": 1.5976957071212243,
+      "contour": 1.646287389061883
+    },
+    "ratio": {
+      "mean": 2.5796571923128098,
+      "contour": 2.440418957731542
+    }
+  },
+  "mm": {
+    "mean": {
+      "hip_width": {
+        "mae": 5.613561207571065,
+        "rmse": 7.9510850262387915,
+        "bias": -2.4158453015843406e-14,
+        "crps": 4.393442627643617,
+        "coverage50": 0.5,
+        "width50": 7.410092334219954,
+        "coverage90": 0.9,
+        "width90": 33.79336994150083,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 24.73157785707803
+      },
+      "pelvis_width": {
+        "mae": 12.819644510433694,
+        "rmse": 15.259265526103235,
+        "bias": 3.836930773104541e-14,
+        "crps": 9.122611171321594,
+        "coverage50": 0.5,
+        "width50": 22.528580974480974,
+        "coverage90": 0.9,
+        "width90": 49.34219761204984,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 43.998459934869864
+      },
+      "thigh": {
+        "mae": 26.56973186628405,
+        "rmse": 30.774329626200736,
+        "bias": 8.242295734817162e-14,
+        "crps": 18.406498611508006,
+        "coverage50": 0.5,
+        "width50": 55.5726566890536,
+        "coverage90": 0.9,
+        "width90": 104.74414988728252,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 77.92253443673373
+      },
+      "shank": {
+        "mae": 25.117255218813334,
+        "rmse": 31.039287764152803,
+        "bias": 4.5474735088646414e-14,
+        "crps": 18.479737111195256,
+        "coverage50": 0.5,
+        "width50": 50.0485343559827,
+        "coverage90": 0.9,
+        "width90": 105.36337412903599,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 90.51764225346436
+      },
+      "femur_l": {
+        "mae": 27.19373233305031,
+        "rmse": 31.76533377677221,
+        "bias": -3.979039320256561e-14,
+        "crps": 18.95572930963946,
+        "coverage50": 0.5,
+        "width50": 52.320212277122764,
+        "coverage90": 0.9,
+        "width90": 110.82635479685693,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 79.27179374318753
+      },
+      "tibia_r": {
+        "mae": 24.188553433200237,
+        "rmse": 29.04396607314077,
+        "bias": 1.4210854715202004e-14,
+        "crps": 17.158137107641018,
+        "coverage50": 0.5,
+        "width50": 46.69633813836266,
+        "coverage90": 0.9,
+        "width90": 95.29033591099173,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 85.37909010888582
+      },
+      "tibia_l": {
+        "mae": 24.41193941608701,
+        "rmse": 29.619319269910143,
+        "bias": 1.9895196601282804e-14,
+        "crps": 17.624638203698098,
+        "coverage50": 0.5,
+        "width50": 45.39153259965277,
+        "coverage90": 0.9,
+        "width90": 103.1555685358793,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 87.12093047948238
+      },
+      "fibula_r": {
+        "mae": 24.085291971370907,
+        "rmse": 29.492762208406063,
+        "bias": -3.410605131648481e-14,
+        "crps": 17.534159273141174,
+        "coverage50": 0.5,
+        "width50": 52.64247053788115,
+        "coverage90": 0.9,
+        "width90": 103.38940553280823,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 79.04106439052701
+      },
+      "calcaneus_r": {
+        "mae": 4.890767401496371,
+        "rmse": 5.49184272124796,
+        "bias": -7.105427357601002e-15,
+        "crps": 3.265017446643636,
+        "coverage50": 0.5,
+        "width50": 9.43739992864504,
+        "coverage90": 0.9,
+        "width90": 18.42507952010074,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 14.288210826945564
+      },
+      "talus_r": {
+        "mae": 5.0828502482685085,
+        "rmse": 5.660739758075394,
+        "bias": -5.684341886080802e-15,
+        "crps": 3.376862234146386,
+        "coverage50": 0.5,
+        "width50": 9.859718178799337,
+        "coverage90": 0.9,
+        "width90": 17.454420027696685,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 14.845711154445912
+      },
+      "patella_r": {
+        "mae": 3.9876607851081616,
+        "rmse": 4.986623613667737,
+        "bias": -2.1316282072803005e-15,
+        "crps": 2.916914789122651,
+        "coverage50": 0.5,
+        "width50": 6.805817767796588,
+        "coverage90": 0.9,
+        "width90": 17.765696931878637,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 13.727805278013559
+      }
+    },
+    "ratio": {
+      "hip_width": {
+        "mae": 11.776375850465243,
+        "rmse": 14.795817534939152,
+        "bias": 0.8726668595976974,
+        "crps": 8.61843848197674,
+        "coverage50": 0.5,
+        "width50": 23.702223866872085,
+        "coverage90": 0.9,
+        "width90": 55.16208794491631,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 37.29155729237061
+      },
+      "pelvis_width": {
+        "mae": 15.854155831501725,
+        "rmse": 20.37002019198136,
+        "bias": 1.033987707493513,
+        "crps": 12.013889619808339,
+        "coverage50": 0.5,
+        "width50": 25.70915199720846,
+        "coverage90": 0.9,
+        "width90": 76.90911749393754,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 59.93933205136136
+      },
+      "thigh": {
+        "mae": 4.033748092216792,
+        "rmse": 5.602541029265104,
+        "bias": -0.04234164606430113,
+        "crps": 2.9461031930001167,
+        "coverage50": 0.5,
+        "width50": 4.601216704291057,
+        "coverage90": 0.9,
+        "width90": 24.42798431194324,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 12.486746457020041
+      },
+      "shank": {
+        "mae": 7.592115127975665,
+        "rmse": 9.64360358470294,
+        "bias": 0.037240174436618645,
+        "crps": 5.635334594450018,
+        "coverage50": 0.5,
+        "width50": 12.28554004147352,
+        "coverage90": 0.9,
+        "width90": 39.16740221914381,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 26.565730455280836
+      },
+      "femur_l": {
+        "mae": 4.954945381060009,
+        "rmse": 6.8255390831213125,
+        "bias": 0.15770855237338993,
+        "crps": 3.692383907830235,
+        "coverage50": 0.5,
+        "width50": 6.844785072508662,
+        "coverage90": 0.9,
+        "width90": 30.290934918906657,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 15.567947021147745
+      },
+      "tibia_r": {
+        "mae": 8.372417618812424,
+        "rmse": 10.391333862807834,
+        "bias": 0.09318224674134683,
+        "crps": 6.180878689514843,
+        "coverage50": 0.5,
+        "width50": 15.798602974186997,
+        "coverage90": 0.9,
+        "width90": 39.68676560597055,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 29.24336389065055
+      },
+      "tibia_l": {
+        "mae": 6.862939207498019,
+        "rmse": 8.383321466083476,
+        "bias": -0.007511840664582792,
+        "crps": 5.014397962593318,
+        "coverage50": 0.5,
+        "width50": 12.978137770744524,
+        "coverage90": 0.9,
+        "width90": 28.7463825718092,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 25.38596532376771
+      },
+      "fibula_r": {
+        "mae": 6.3395367335391,
+        "rmse": 8.239694253270237,
+        "bias": -0.058129227347799885,
+        "crps": 4.824248232878817,
+        "coverage50": 0.5,
+        "width50": 13.369152147805062,
+        "coverage90": 0.9,
+        "width90": 31.158904198518066,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 21.166887553174856
+      },
+      "calcaneus_r": {
+        "mae": 3.2635568439504374,
+        "rmse": 4.125546574366771,
+        "bias": 0.14195165402685248,
+        "crps": 2.402132139395116,
+        "coverage50": 0.5,
+        "width50": 5.10662711021047,
+        "coverage90": 0.9,
+        "width90": 15.247837413157924,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 12.526834582779951
+      },
+      "talus_r": {
+        "mae": 3.1770280517526244,
+        "rmse": 4.130567512390284,
+        "bias": 0.041739718157963776,
+        "crps": 2.4300751906391076,
+        "coverage50": 0.5,
+        "width50": 5.191593280577941,
+        "coverage90": 0.9,
+        "width90": 14.901750659745497,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.853204255717646
+      },
+      "patella_r": {
+        "mae": 3.3634360329194037,
+        "rmse": 4.240297955074007,
+        "bias": 0.04609777291587882,
+        "crps": 2.2743095053525044,
+        "coverage50": 0.5,
+        "width50": 4.274591735889554,
+        "coverage90": 0.9,
+        "width90": 15.23016834750014,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.49481502879207
+      }
+    },
+    "linear": {
+      "hip_width": {
+        "mae": 6.042746736962424,
+        "rmse": 8.719131147893508,
+        "bias": -0.07451257138635725,
+        "crps": 4.833672975054766,
+        "coverage50": 0.5,
+        "width50": 7.811049188304939,
+        "coverage90": 0.9,
+        "width90": 38.455671440762295,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 26.383177160103525
+      },
+      "pelvis_width": {
+        "mae": 12.535466858902693,
+        "rmse": 15.06681112536028,
+        "bias": -0.2855917816385144,
+        "crps": 9.055929735970109,
+        "coverage50": 0.5,
+        "width50": 26.33649600480493,
+        "coverage90": 0.9,
+        "width90": 44.79181726219712,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 42.931371139180456
+      },
+      "thigh": {
+        "mae": 3.9388292207258244,
+        "rmse": 5.711536850257406,
+        "bias": 0.006294613020725137,
+        "crps": 2.9605374235347974,
+        "coverage50": 0.5,
+        "width50": 4.430445682236845,
+        "coverage90": 0.9,
+        "width90": 25.15839581600633,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 12.553087830171128
+      },
+      "shank": {
+        "mae": 8.043992219676525,
+        "rmse": 10.150121819028024,
+        "bias": -0.18936437085265254,
+        "crps": 5.967668091500704,
+        "coverage50": 0.5,
+        "width50": 12.740250705520335,
+        "coverage90": 0.9,
+        "width90": 39.72223628577302,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 28.689484503152578
+      },
+      "femur_l": {
+        "mae": 4.935947754407192,
+        "rmse": 6.710264410171973,
+        "bias": 0.10301595677709656,
+        "crps": 3.6583066973968434,
+        "coverage50": 0.5,
+        "width50": 7.010779243684135,
+        "coverage90": 0.9,
+        "width90": 27.780462717090938,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 17.168272961731248
+      },
+      "tibia_r": {
+        "mae": 9.075409524897008,
+        "rmse": 11.357808999722126,
+        "bias": -0.3813625395189774,
+        "crps": 6.776118310023785,
+        "coverage50": 0.5,
+        "width50": 15.740121246359658,
+        "coverage90": 0.9,
+        "width90": 43.23790672011134,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 33.618242138372224
+      },
+      "tibia_l": {
+        "mae": 7.341383688532824,
+        "rmse": 9.004767408596885,
+        "bias": -0.23279650776930794,
+        "crps": 5.3956838197086565,
+        "coverage50": 0.5,
+        "width50": 13.326531420601153,
+        "coverage90": 0.9,
+        "width90": 30.95533732310986,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 27.45935698404718
+      },
+      "fibula_r": {
+        "mae": 6.5966969752691424,
+        "rmse": 8.541040614376296,
+        "bias": -0.1421099111699647,
+        "crps": 4.964161120927262,
+        "coverage50": 0.5,
+        "width50": 12.450227816372376,
+        "coverage90": 0.9,
+        "width90": 33.19357525809048,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 22.921215718677225
+      },
+      "calcaneus_r": {
+        "mae": 3.184996248820404,
+        "rmse": 3.818142528720489,
+        "bias": -0.025333139939594674,
+        "crps": 2.2891027124636065,
+        "coverage50": 0.5,
+        "width50": 7.0837471426702,
+        "coverage90": 0.9,
+        "width90": 12.005270497387931,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 10.624535337035322
+      },
+      "talus_r": {
+        "mae": 3.5114349650331285,
+        "rmse": 4.380530887328049,
+        "bias": -0.047326641540119854,
+        "crps": 2.61564786950975,
+        "coverage50": 0.5,
+        "width50": 5.933426940261144,
+        "coverage90": 0.9,
+        "width90": 15.721533793349701,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 12.314074177506816
+      },
+      "patella_r": {
+        "mae": 3.4239750654698256,
+        "rmse": 4.355600395008856,
+        "bias": -0.031219239400295962,
+        "crps": 2.4270075079290105,
+        "coverage50": 0.5,
+        "width50": 5.573078378324432,
+        "coverage90": 0.9,
+        "width90": 15.934600564567035,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.913441444853667
+      }
+    },
+    "contour": {
+      "hip_width": {
+        "mae": 7.377433320323576,
+        "rmse": 10.968497922628078,
+        "bias": 0.20590536897534834,
+        "crps": 6.0679452044759605,
+        "coverage50": 0.5,
+        "width50": 8.408952005639513,
+        "coverage90": 0.9,
+        "width90": 49.15629035395451,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 36.83556460536064
+      },
+      "pelvis_width": {
+        "mae": 11.048910644188293,
+        "rmse": 13.63678518543121,
+        "bias": -0.6962489425614266,
+        "crps": 8.04647971365861,
+        "coverage50": 0.55,
+        "width50": 20.981058691929597,
+        "coverage90": 0.9,
+        "width90": 44.56098085970127,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 41.123740555396814
+      },
+      "thigh": {
+        "mae": 3.599295235550892,
+        "rmse": 4.695467650975258,
+        "bias": -0.19778452060987775,
+        "crps": 2.666124920265413,
+        "coverage50": 0.5,
+        "width50": 5.619429236541748,
+        "coverage90": 0.9,
+        "width90": 18.402690653412233,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 13.412170307935835
+      },
+      "shank": {
+        "mae": 7.173308133741173,
+        "rmse": 8.879470106151409,
+        "bias": -0.32029439333316245,
+        "crps": 5.179993284460267,
+        "coverage50": 0.5,
+        "width50": 10.419245787734734,
+        "coverage90": 0.9,
+        "width90": 32.92000149831838,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 24.95537439490868
+      },
+      "femur_l": {
+        "mae": 4.529135092327036,
+        "rmse": 5.703299917790667,
+        "bias": -0.20937688058377546,
+        "crps": 3.378172184197304,
+        "coverage50": 0.5,
+        "width50": 7.864216627651274,
+        "coverage90": 0.9,
+        "width90": 23.552941907582827,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 14.869266572372984
+      },
+      "tibia_r": {
+        "mae": 8.391683965827662,
+        "rmse": 10.992895919762365,
+        "bias": -0.3356368432563158,
+        "crps": 6.531659610293,
+        "coverage50": 0.5,
+        "width50": 13.314074276725254,
+        "coverage90": 0.9,
+        "width90": 40.853281619973465,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 32.84946209408537
+      },
+      "tibia_l": {
+        "mae": 6.985207473053984,
+        "rmse": 8.780064025136031,
+        "bias": -0.29452486391349736,
+        "crps": 5.272967791473497,
+        "coverage50": 0.5,
+        "width50": 11.55084041875171,
+        "coverage90": 0.9,
+        "width90": 30.86099459013484,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 27.45842146841253
+      },
+      "fibula_r": {
+        "mae": 6.775076445787562,
+        "rmse": 8.26459180207751,
+        "bias": -0.41827885633391587,
+        "crps": 4.870166023633038,
+        "coverage50": 0.5,
+        "width50": 12.295578368899461,
+        "coverage90": 0.9,
+        "width90": 28.442879645058248,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 23.40746273652571
+      },
+      "calcaneus_r": {
+        "mae": 3.117175136677191,
+        "rmse": 3.6612573443644933,
+        "bias": -0.15417053088893268,
+        "crps": 2.2108965558306357,
+        "coverage50": 0.5,
+        "width50": 6.33059832187583,
+        "coverage90": 0.9,
+        "width90": 11.963158705957884,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 10.302175083969441
+      },
+      "talus_r": {
+        "mae": 3.3961919977256914,
+        "rmse": 4.1573833748519995,
+        "bias": -0.07059636394456632,
+        "crps": 2.468347784500354,
+        "coverage50": 0.5,
+        "width50": 5.254435014765791,
+        "coverage90": 0.9,
+        "width90": 15.377289781057652,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.721134410694626
+      },
+      "patella_r": {
+        "mae": 3.3509197427140256,
+        "rmse": 4.129441797155767,
+        "bias": -0.028460663787497963,
+        "crps": 2.2834671306569896,
+        "coverage50": 0.55,
+        "width50": 5.54919862937506,
+        "coverage90": 0.9,
+        "width90": 15.257665412255022,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.099987338000311
+      }
+    },
+    "swapped": {
+      "hip_width": {
+        "mae": 5.631157509168797,
+        "rmse": 8.607391186279811,
+        "bias": -0.4665760153053455,
+        "crps": 4.68775251786803,
+        "coverage50": 0.5,
+        "width50": 8.206804231991464,
+        "coverage90": 0.95,
+        "width90": 39.40280037185874,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 27.98166076941367
+      },
+      "pelvis_width": {
+        "mae": 12.494920969767291,
+        "rmse": 15.027675443058273,
+        "bias": -0.009097741512233882,
+        "crps": 8.98757427841198,
+        "coverage50": 0.55,
+        "width50": 29.25456836293953,
+        "coverage90": 0.9,
+        "width90": 48.02111148282396,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 43.66365069534488
+      },
+      "thigh": {
+        "mae": 3.782193378325849,
+        "rmse": 5.273182458536116,
+        "bias": 0.20576138820482015,
+        "crps": 2.829899759313628,
+        "coverage50": 0.55,
+        "width50": 5.280144104428254,
+        "coverage90": 0.9,
+        "width90": 25.589679290076933,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 14.500752941486187
+      },
+      "shank": {
+        "mae": 8.352830272599652,
+        "rmse": 10.243378973699414,
+        "bias": -0.08459532051515453,
+        "crps": 6.106812750632387,
+        "coverage50": 0.45,
+        "width50": 13.892560024851685,
+        "coverage90": 0.9,
+        "width90": 40.798000398651666,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 29.74074521906157
+      },
+      "femur_l": {
+        "mae": 5.347840143168156,
+        "rmse": 7.831121043206011,
+        "bias": 0.015344715184994584,
+        "crps": 3.989144241367172,
+        "coverage50": 0.55,
+        "width50": 7.244692880182154,
+        "coverage90": 0.9,
+        "width90": 29.60929601050948,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 16.83853976312123
+      },
+      "tibia_r": {
+        "mae": 9.654086685669688,
+        "rmse": 12.019518302263537,
+        "bias": -0.23228943088006987,
+        "crps": 7.226276856930069,
+        "coverage50": 0.45,
+        "width50": 16.17447904396294,
+        "coverage90": 0.9,
+        "width90": 45.53350356561274,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 35.274863835730606
+      },
+      "tibia_l": {
+        "mae": 7.7118364448494106,
+        "rmse": 9.433369358816254,
+        "bias": -0.17709231318738147,
+        "crps": 5.674215937856626,
+        "coverage50": 0.5,
+        "width50": 13.494611004707261,
+        "coverage90": 0.85,
+        "width90": 32.85243587870969,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 28.77001758402066
+      },
+      "fibula_r": {
+        "mae": 6.312056831878664,
+        "rmse": 8.050341312544294,
+        "bias": 0.12963934538824445,
+        "crps": 4.700674299219804,
+        "coverage50": 0.5,
+        "width50": 13.606380128284016,
+        "coverage90": 0.95,
+        "width90": 34.26598754235412,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 24.7891923871068
+      },
+      "calcaneus_r": {
+        "mae": 3.2976473029436826,
+        "rmse": 3.8168621103244087,
+        "bias": -0.02949826427669606,
+        "crps": 2.3211419553012256,
+        "coverage50": 0.45,
+        "width50": 7.004809735797221,
+        "coverage90": 0.95,
+        "width90": 12.281586687134881,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 11.116313475110227
+      },
+      "talus_r": {
+        "mae": 3.576856406010431,
+        "rmse": 4.385534879372171,
+        "bias": -0.008468995446716221,
+        "crps": 2.648215364930077,
+        "coverage50": 0.45,
+        "width50": 6.280753127081004,
+        "coverage90": 0.95,
+        "width90": 16.133066662253913,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 12.386933039029936
+      },
+      "patella_r": {
+        "mae": 3.4152768527278665,
+        "rmse": 4.408980765831364,
+        "bias": -0.010916624802446151,
+        "crps": 2.4561505424085457,
+        "coverage50": 0.45,
+        "width50": 5.557579742457241,
+        "coverage90": 0.9,
+        "width90": 16.03870714421948,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 12.169643320533421
+      }
+    },
+    "plus10": {
+      "hip_width": {
+        "mae": 7.476989085404222,
+        "rmse": 11.138086376634478,
+        "bias": 0.07677685315281906,
+        "crps": 6.144019026879414,
+        "coverage50": 0.5,
+        "width50": 8.42742022525024,
+        "coverage90": 0.9,
+        "width90": 49.36562733372327,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 37.09304303079382
+      },
+      "pelvis_width": {
+        "mae": 11.097063232461354,
+        "rmse": 13.60076043266619,
+        "bias": -1.0047478357939028,
+        "crps": 8.037887644716946,
+        "coverage50": 0.45,
+        "width50": 20.768640064313228,
+        "coverage90": 0.9,
+        "width90": 44.66955684828523,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 41.19813371325773
+      },
+      "thigh": {
+        "mae": 3.702743417155901,
+        "rmse": 4.822623578605954,
+        "bias": -0.314147000547635,
+        "crps": 2.7811913996836695,
+        "coverage50": 0.55,
+        "width50": 5.628668347017154,
+        "coverage90": 0.9,
+        "width90": 18.444217736415844,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 13.387929234730914
+      },
+      "shank": {
+        "mae": 7.007033599077081,
+        "rmse": 8.815308364838014,
+        "bias": -0.2006706103694654,
+        "crps": 5.160467350810025,
+        "coverage50": 0.5,
+        "width50": 10.453977754831712,
+        "coverage90": 0.9,
+        "width90": 32.92503391362559,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 25.14484993161148
+      },
+      "femur_l": {
+        "mae": 4.643153894653923,
+        "rmse": 5.731284644885951,
+        "bias": -0.3877965302935678,
+        "crps": 3.420160695574322,
+        "coverage50": 0.5,
+        "width50": 7.870375791023574,
+        "coverage90": 0.9,
+        "width90": 23.407002823624726,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 14.865372586222923
+      },
+      "tibia_r": {
+        "mae": 8.427071719000622,
+        "rmse": 10.983489826943083,
+        "bias": -0.2827520223790259,
+        "crps": 6.529305342278373,
+        "coverage50": 0.5,
+        "width50": 13.413474607873411,
+        "coverage90": 0.9,
+        "width90": 40.72174512938383,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 33.02974133344538
+      },
+      "tibia_l": {
+        "mae": 6.985030375092217,
+        "rmse": 8.757279381597948,
+        "bias": -0.32300126576932087,
+        "crps": 5.271862845786336,
+        "coverage50": 0.5,
+        "width50": 11.576194604277479,
+        "coverage90": 0.9,
+        "width90": 30.971867872070163,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 27.554225832542432
+      },
+      "fibula_r": {
+        "mae": 6.721334976747736,
+        "rmse": 8.215666987153577,
+        "bias": -0.39012413965594134,
+        "crps": 4.8599302907624935,
+        "coverage50": 0.5,
+        "width50": 12.355801352623676,
+        "coverage90": 0.9,
+        "width90": 28.492143485612804,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 23.523993114444277
+      },
+      "calcaneus_r": {
+        "mae": 3.1337244997883147,
+        "rmse": 3.682991782591276,
+        "bias": -0.08674408487998733,
+        "crps": 2.224483812460794,
+        "coverage50": 0.5,
+        "width50": 6.362514006977503,
+        "coverage90": 0.9,
+        "width90": 12.052009073351737,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 10.318965828579419
+      },
+      "talus_r": {
+        "mae": 3.4019320725542306,
+        "rmse": 4.182624954397005,
+        "bias": -0.0256544030773437,
+        "crps": 2.4829662707711497,
+        "coverage50": 0.45,
+        "width50": 5.252044643481268,
+        "coverage90": 0.9,
+        "width90": 15.37289822431211,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.758731353361242
+      },
+      "patella_r": {
+        "mae": 3.430108733335584,
+        "rmse": 4.156608894227317,
+        "bias": 0.12157151035335864,
+        "crps": 2.3058072248766814,
+        "coverage50": 0.5,
+        "width50": 5.534957079345043,
+        "coverage90": 0.9,
+        "width90": 15.233302395692613,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.149770747285906
+      }
+    },
+    "minus10": {
+      "hip_width": {
+        "mae": 7.253545841744858,
+        "rmse": 10.728371143726003,
+        "bias": 0.3608529302449995,
+        "crps": 5.958240672870002,
+        "coverage50": 0.5,
+        "width50": 8.475526670797764,
+        "coverage90": 0.9,
+        "width90": 48.7589028329822,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 36.559280505787726
+      },
+      "pelvis_width": {
+        "mae": 11.086383580618344,
+        "rmse": 13.700083297801335,
+        "bias": -0.48036743454932634,
+        "crps": 8.078773108579199,
+        "coverage50": 0.55,
+        "width50": 21.141518110261096,
+        "coverage90": 0.9,
+        "width90": 44.47964471950534,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 41.168389081215565
+      },
+      "thigh": {
+        "mae": 3.5185346875269006,
+        "rmse": 4.618107312313511,
+        "bias": -0.016335617970750605,
+        "crps": 2.556927742438304,
+        "coverage50": 0.5,
+        "width50": 5.605135607508865,
+        "coverage90": 0.95,
+        "width90": 18.303454650525374,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 13.458539776991056
+      },
+      "shank": {
+        "mae": 7.407024153670579,
+        "rmse": 8.972442449738033,
+        "bias": -0.37516733682645054,
+        "crps": 5.202962830311361,
+        "coverage50": 0.5,
+        "width50": 10.399766158463871,
+        "coverage90": 0.9,
+        "width90": 32.917874440756634,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 24.77605449657595
+      },
+      "femur_l": {
+        "mae": 4.574166625497102,
+        "rmse": 5.747327958267918,
+        "bias": 0.03815931261317758,
+        "crps": 3.379624205128858,
+        "coverage50": 0.35,
+        "width50": 7.931111300367436,
+        "coverage90": 0.9,
+        "width90": 23.71671738694213,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 14.892495000254709
+      },
+      "tibia_r": {
+        "mae": 8.396367385899122,
+        "rmse": 10.996560717472528,
+        "bias": -0.37622861451750966,
+        "crps": 6.524359644706389,
+        "coverage50": 0.5,
+        "width50": 13.240565296991594,
+        "coverage90": 0.9,
+        "width90": 41.02408584447866,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 32.67125093686465
+      },
+      "tibia_l": {
+        "mae": 6.9777961024529445,
+        "rmse": 8.80884352774946,
+        "bias": -0.22991634274539194,
+        "crps": 5.283615306550557,
+        "coverage50": 0.5,
+        "width50": 11.539099874894484,
+        "coverage90": 0.9,
+        "width90": 30.749515539763536,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 27.366167027502435
+      },
+      "fibula_r": {
+        "mae": 6.790491526940016,
+        "rmse": 8.31755022813074,
+        "bias": -0.4032000568803511,
+        "crps": 4.880668332779775,
+        "coverage50": 0.5,
+        "width50": 12.238535129010009,
+        "coverage90": 0.9,
+        "width90": 28.390625289717434,
+        "linearQuantileCoverage90": 0.75,
+        "linearQuantileWidth90": 23.2901416773933
+      },
+      "calcaneus_r": {
+        "mae": 3.104335215053711,
+        "rmse": 3.6520473825359785,
+        "bias": -0.26193790995459165,
+        "crps": 2.202464406827806,
+        "coverage50": 0.5,
+        "width50": 6.297486251991488,
+        "coverage90": 0.9,
+        "width90": 11.87774273441599,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 10.296705341033325
+      },
+      "talus_r": {
+        "mae": 3.3859891330647116,
+        "rmse": 4.1394519304290025,
+        "bias": -0.17554935618999892,
+        "crps": 2.4586040469066295,
+        "coverage50": 0.45,
+        "width50": 5.262002586382531,
+        "coverage90": 0.9,
+        "width90": 15.393811190709252,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.68668281405892
+      },
+      "patella_r": {
+        "mae": 3.2454804717680057,
+        "rmse": 4.117872379260047,
+        "bias": -0.2480573638175681,
+        "crps": 2.2785377411473404,
+        "coverage50": 0.6,
+        "width50": 5.554921593516605,
+        "coverage90": 0.9,
+        "width90": 15.284266388603513,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.060310979060635
+      }
+    },
+    "tilt10": {
+      "hip_width": {
+        "mae": 7.219209307047217,
+        "rmse": 10.698540919209838,
+        "bias": 0.06517097123735027,
+        "crps": 5.947125003363939,
+        "coverage50": 0.5,
+        "width50": 8.464658715274018,
+        "coverage90": 0.9,
+        "width90": 49.66311362956322,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 37.49286376180193
+      },
+      "pelvis_width": {
+        "mae": 11.300070597364819,
+        "rmse": 13.564049102598634,
+        "bias": -2.24589146756433,
+        "crps": 7.937108892212673,
+        "coverage50": 0.45,
+        "width50": 21.047442970257755,
+        "coverage90": 0.95,
+        "width90": 44.66321514923443,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 41.240865696715304
+      },
+      "thigh": {
+        "mae": 9.176181642251027,
+        "rmse": 10.693179235768591,
+        "bias": -8.074919970341455,
+        "crps": 7.346068833450448,
+        "coverage50": 0.15,
+        "width50": 5.601933038997251,
+        "coverage90": 0.75,
+        "width90": 18.470004540362684,
+        "linearQuantileCoverage90": 0.55,
+        "linearQuantileWidth90": 13.37905842205337
+      },
+      "shank": {
+        "mae": 10.366232709163853,
+        "rmse": 12.583319845278432,
+        "bias": -7.87881102581539,
+        "crps": 7.208596600350073,
+        "coverage50": 0.3,
+        "width50": 10.361370214793954,
+        "coverage90": 0.75,
+        "width90": 33.377245551262874,
+        "linearQuantileCoverage90": 0.65,
+        "linearQuantileWidth90": 24.945943543203082
+      },
+      "femur_l": {
+        "mae": 9.666423075537798,
+        "rmse": 10.85429616254374,
+        "bias": -8.491583364958919,
+        "crps": 7.218035842866739,
+        "coverage50": 0.15,
+        "width50": 7.864003982186759,
+        "coverage90": 0.8,
+        "width90": 22.920657670334812,
+        "linearQuantileCoverage90": 0.4,
+        "linearQuantileWidth90": 14.899755175893166
+      },
+      "tibia_r": {
+        "mae": 11.09877036099887,
+        "rmse": 14.038023230918045,
+        "bias": -6.989941492498488,
+        "crps": 8.133745204489692,
+        "coverage50": 0.5,
+        "width50": 13.305760191289437,
+        "coverage90": 0.8,
+        "width90": 40.22603895555287,
+        "linearQuantileCoverage90": 0.75,
+        "linearQuantileWidth90": 32.91230905011099
+      },
+      "tibia_l": {
+        "mae": 10.092965635979008,
+        "rmse": 12.441041398585163,
+        "bias": -7.502468279824339,
+        "crps": 7.1379397408108884,
+        "coverage50": 0.35,
+        "width50": 11.625608237871043,
+        "coverage90": 0.85,
+        "width90": 31.230962113482974,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 27.71232241724793
+      },
+      "fibula_r": {
+        "mae": 9.844583670272058,
+        "rmse": 11.796474925367225,
+        "bias": -7.717292283995389,
+        "crps": 6.781108456634563,
+        "coverage50": 0.25,
+        "width50": 12.419115800185844,
+        "coverage90": 0.7,
+        "width90": 28.61762600003117,
+        "linearQuantileCoverage90": 0.7,
+        "linearQuantileWidth90": 23.535327049593096
+      },
+      "calcaneus_r": {
+        "mae": 3.108390200964545,
+        "rmse": 3.668608113285359,
+        "bias": -1.1810321109524842,
+        "crps": 2.158114449623308,
+        "coverage50": 0.6,
+        "width50": 6.345326025633289,
+        "coverage90": 0.85,
+        "width90": 12.150338244512536,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 10.33603042565387
+      },
+      "talus_r": {
+        "mae": 3.493345675033295,
+        "rmse": 4.1463600730225645,
+        "bias": -1.0238215832081696,
+        "crps": 2.454647308161481,
+        "coverage50": 0.3,
+        "width50": 5.234091928165931,
+        "coverage90": 0.8,
+        "width90": 15.24862107524911,
+        "linearQuantileCoverage90": 0.75,
+        "linearQuantileWidth90": 11.832934316120284
+      },
+      "patella_r": {
+        "mae": 3.1284683211543856,
+        "rmse": 4.155611273376106,
+        "bias": -0.5623176562318839,
+        "crps": 2.3274755438033212,
+        "coverage50": 0.65,
+        "width50": 5.552506912109667,
+        "coverage90": 0.9,
+        "width90": 15.157662682064606,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.05534871161835
+      }
+    },
+    "tilt-10": {
+      "hip_width": {
+        "mae": 7.369204819268042,
+        "rmse": 11.09946622299477,
+        "bias": 0.3738136568691502,
+        "crps": 6.079627846371143,
+        "coverage50": 0.55,
+        "width50": 8.351677809878948,
+        "coverage90": 0.9,
+        "width90": 49.144185621938426,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 36.96984923104314
+      },
+      "pelvis_width": {
+        "mae": 11.234014056079817,
+        "rmse": 13.742307623306408,
+        "bias": -0.5867152473752171,
+        "crps": 8.117342707591462,
+        "coverage50": 0.45,
+        "width50": 21.09991213157696,
+        "coverage90": 0.9,
+        "width90": 44.784681050658435,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 41.32980718356794
+      },
+      "thigh": {
+        "mae": 3.9569437151144284,
+        "rmse": 7.168498083958487,
+        "bias": -2.5801936435492765,
+        "crps": 3.354376989971019,
+        "coverage50": 0.65,
+        "width50": 5.651186482219313,
+        "coverage90": 0.95,
+        "width90": 18.29523336331006,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 13.3574853319993
+      },
+      "shank": {
+        "mae": 9.396387656091497,
+        "rmse": 10.484000415199912,
+        "bias": -2.6259144748089454,
+        "crps": 6.219348777083086,
+        "coverage50": 0.25,
+        "width50": 10.452067815865693,
+        "coverage90": 0.85,
+        "width90": 33.01844108990201,
+        "linearQuantileCoverage90": 0.7,
+        "linearQuantileWidth90": 25.00389131400115
+      },
+      "femur_l": {
+        "mae": 5.925209373950824,
+        "rmse": 8.517564411351323,
+        "bias": -2.4059720948140493,
+        "crps": 4.448914961782374,
+        "coverage50": 0.4,
+        "width50": 7.879017759627226,
+        "coverage90": 0.9,
+        "width90": 23.573427850127167,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 14.87897833722256
+      },
+      "tibia_r": {
+        "mae": 9.679819412292636,
+        "rmse": 11.799734526587084,
+        "bias": -2.6468909226290522,
+        "crps": 7.0215035769971745,
+        "coverage50": 0.45,
+        "width50": 13.296061996289747,
+        "coverage90": 0.9,
+        "width90": 40.911146298897705,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 33.01319450479508
+      },
+      "tibia_l": {
+        "mae": 8.749185976062739,
+        "rmse": 10.087602552885228,
+        "bias": -2.5872181719734555,
+        "crps": 6.079654243220137,
+        "coverage50": 0.35,
+        "width50": 11.466128627456854,
+        "coverage90": 0.85,
+        "width90": 31.209849753809596,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 27.57448089454516
+      },
+      "fibula_r": {
+        "mae": 8.75478170735316,
+        "rmse": 10.259161772105827,
+        "bias": -2.6503783453669856,
+        "crps": 5.894702239938134,
+        "coverage50": 0.3,
+        "width50": 12.303028439020864,
+        "coverage90": 0.85,
+        "width90": 28.403938552314834,
+        "linearQuantileCoverage90": 0.7,
+        "linearQuantileWidth90": 23.54270096866835
+      },
+      "calcaneus_r": {
+        "mae": 3.207700580693485,
+        "rmse": 3.879657827259547,
+        "bias": -0.4008482558719237,
+        "crps": 2.3319473287161925,
+        "coverage50": 0.5,
+        "width50": 6.334862427128919,
+        "coverage90": 0.9,
+        "width90": 12.06387975172937,
+        "linearQuantileCoverage90": 0.7,
+        "linearQuantileWidth90": 10.354686674581483
+      },
+      "talus_r": {
+        "mae": 3.4478960012810758,
+        "rmse": 4.3166588638087795,
+        "bias": -0.2947741294797538,
+        "crps": 2.562144649666928,
+        "coverage50": 0.45,
+        "width50": 5.244904493565785,
+        "coverage90": 0.9,
+        "width90": 15.493408477184735,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.7723476116705
+      },
+      "patella_r": {
+        "mae": 3.409915640229001,
+        "rmse": 4.194939106179141,
+        "bias": -0.220209249947451,
+        "crps": 2.313600933500318,
+        "coverage50": 0.55,
+        "width50": 5.549180655277778,
+        "coverage90": 0.9,
+        "width90": 15.203072190349317,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.093141628440543
+      }
+    },
+    "scale95": {
+      "hip_width": {
+        "mae": 7.211926446143122,
+        "rmse": 10.639901212736213,
+        "bias": 0.136773276327105,
+        "crps": 5.909866699553642,
+        "coverage50": 0.5,
+        "width50": 8.4341792893219,
+        "coverage90": 0.9,
+        "width90": 49.94334581785993,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 38.69854894094003
+      },
+      "pelvis_width": {
+        "mae": 12.336514864625896,
+        "rmse": 14.266272740131992,
+        "bias": -4.744678659235523,
+        "crps": 8.310486654341153,
+        "coverage50": 0.4,
+        "width50": 21.186532838167643,
+        "coverage90": 0.9,
+        "width90": 45.23322793750525,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 42.076506885685305
+      },
+      "thigh": {
+        "mae": 21.018319149360366,
+        "rmse": 21.575249721062818,
+        "bias": -21.018319149360366,
+        "crps": 18.437215114326833,
+        "coverage50": 0.0,
+        "width50": 5.585702247249498,
+        "coverage90": 0.0,
+        "width90": 18.320466259649706,
+        "linearQuantileCoverage90": 0.0,
+        "linearQuantileWidth90": 13.244134020215128
+      },
+      "shank": {
+        "mae": 20.61765852309566,
+        "rmse": 22.437518961813826,
+        "bias": -20.61765852309566,
+        "crps": 16.11169478705389,
+        "coverage50": 0.1,
+        "width50": 10.369621695132523,
+        "coverage90": 0.15,
+        "width90": 34.16438300875012,
+        "linearQuantileCoverage90": 0.15,
+        "linearQuantileWidth90": 25.131567749864313
+      },
+      "femur_l": {
+        "mae": 21.731099797703184,
+        "rmse": 22.54108412708052,
+        "bias": -21.731099797703184,
+        "crps": 18.53699053127123,
+        "coverage50": 0.0,
+        "width50": 7.842368612129297,
+        "coverage90": 0.0,
+        "width90": 22.467418358244576,
+        "linearQuantileCoverage90": 0.0,
+        "linearQuantileWidth90": 15.008345926416627
+      },
+      "tibia_r": {
+        "mae": 19.129026180568516,
+        "rmse": 21.97096326457395,
+        "bias": -19.042217961057695,
+        "crps": 14.224705650034895,
+        "coverage50": 0.15,
+        "width50": 13.41511714217044,
+        "coverage90": 0.5,
+        "width90": 40.29484264121567,
+        "linearQuantileCoverage90": 0.45,
+        "linearQuantileWidth90": 33.16995157821352
+      },
+      "tibia_l": {
+        "mae": 19.87691392342562,
+        "rmse": 21.687530543952896,
+        "bias": -19.87691392342562,
+        "crps": 15.22398878460925,
+        "coverage50": 0.1,
+        "width50": 11.554023504206796,
+        "coverage90": 0.25,
+        "width90": 32.25301387624954,
+        "linearQuantileCoverage90": 0.25,
+        "linearQuantileWidth90": 28.451465770570973
+      },
+      "fibula_r": {
+        "mae": 19.91060791868895,
+        "rmse": 21.538763469734565,
+        "bias": -19.91060791868895,
+        "crps": 15.32105062339227,
+        "coverage50": 0.05,
+        "width50": 12.493603098894724,
+        "coverage90": 0.2,
+        "width90": 28.87389126161404,
+        "linearQuantileCoverage90": 0.2,
+        "linearQuantileWidth90": 23.972067216849076
+      },
+      "calcaneus_r": {
+        "mae": 3.9019109588463863,
+        "rmse": 4.751315059173707,
+        "bias": -3.0956621365320545,
+        "crps": 2.7318945490141293,
+        "coverage50": 0.45,
+        "width50": 6.348893108478548,
+        "coverage90": 0.7,
+        "width90": 12.575179919492538,
+        "linearQuantileCoverage90": 0.65,
+        "linearQuantileWidth90": 10.461794425539896
+      },
+      "talus_r": {
+        "mae": 4.257066181339108,
+        "rmse": 5.0093541917522595,
+        "bias": -2.8656519532377756,
+        "crps": 2.9049510730981605,
+        "coverage50": 0.3,
+        "width50": 5.205964003212648,
+        "coverage90": 0.8,
+        "width90": 15.45256768615929,
+        "linearQuantileCoverage90": 0.75,
+        "linearQuantileWidth90": 12.06241373454256
+      },
+      "patella_r": {
+        "mae": 3.16693921673104,
+        "rmse": 4.597401950635576,
+        "bias": -1.961358224806969,
+        "crps": 2.648295341235307,
+        "coverage50": 0.65,
+        "width50": 5.501618949116212,
+        "coverage90": 0.95,
+        "width90": 15.06088162123741,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 11.032154834988088
+      }
+    },
+    "scale105": {
+      "hip_width": {
+        "mae": 7.542940194504031,
+        "rmse": 11.309877099734301,
+        "bias": 0.27503746162358456,
+        "crps": 6.226888642730119,
+        "coverage50": 0.5,
+        "width50": 8.352047411376601,
+        "coverage90": 0.9,
+        "width90": 48.37930609550794,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 34.96452330541416
+      },
+      "pelvis_width": {
+        "mae": 10.843595698324968,
+        "rmse": 14.201643393024488,
+        "bias": 3.3521807741126666,
+        "crps": 8.481138133600098,
+        "coverage50": 0.65,
+        "width50": 20.600794825239056,
+        "coverage90": 0.85,
+        "width90": 44.2839553592993,
+        "linearQuantileCoverage90": 0.75,
+        "linearQuantileWidth90": 40.13334234560486
+      },
+      "thigh": {
+        "mae": 20.6227501081406,
+        "rmse": 21.209530701169033,
+        "bias": 20.6227501081406,
+        "crps": 18.395819974500135,
+        "coverage50": 0.0,
+        "width50": 5.6613474443248695,
+        "coverage90": 0.0,
+        "width90": 18.497403720655434,
+        "linearQuantileCoverage90": 0.0,
+        "linearQuantileWidth90": 13.579296570744251
+      },
+      "shank": {
+        "mae": 19.97706973642933,
+        "rmse": 21.946449166434356,
+        "bias": 19.97706973642933,
+        "crps": 16.205370936707798,
+        "coverage50": 0.0,
+        "width50": 10.490952819130058,
+        "coverage90": 0.6,
+        "width90": 31.723339938182214,
+        "linearQuantileCoverage90": 0.3,
+        "linearQuantileWidth90": 24.84024402181665
+      },
+      "femur_l": {
+        "mae": 21.312346036535637,
+        "rmse": 22.09592228231022,
+        "bias": 21.312346036535637,
+        "crps": 18.451526736841434,
+        "coverage50": 0.0,
+        "width50": 7.845812856421636,
+        "coverage90": 0.05,
+        "width90": 24.647339611013464,
+        "linearQuantileCoverage90": 0.0,
+        "linearQuantileWidth90": 14.790102090547512
+      },
+      "tibia_r": {
+        "mae": 18.822793764079577,
+        "rmse": 21.480200151555504,
+        "bias": 18.370944274545046,
+        "crps": 14.316079363355282,
+        "coverage50": 0.2,
+        "width50": 13.240985373584632,
+        "coverage90": 0.6,
+        "width90": 41.70798800883091,
+        "linearQuantileCoverage90": 0.35,
+        "linearQuantileWidth90": 32.45755545071064
+      },
+      "tibia_l": {
+        "mae": 19.287864195598612,
+        "rmse": 21.303364192289443,
+        "bias": 19.287864195598612,
+        "crps": 15.366495765475207,
+        "coverage50": 0.05,
+        "width50": 11.453415812108227,
+        "coverage90": 0.4,
+        "width90": 29.587181898913094,
+        "linearQuantileCoverage90": 0.25,
+        "linearQuantileWidth90": 26.545041205270444
+      },
+      "fibula_r": {
+        "mae": 19.0740502060211,
+        "rmse": 20.876699893900568,
+        "bias": 19.0740502060211,
+        "crps": 15.442721744052912,
+        "coverage50": 0.05,
+        "width50": 12.083365152581731,
+        "coverage90": 0.4,
+        "width90": 28.105395532572835,
+        "linearQuantileCoverage90": 0.25,
+        "linearQuantileWidth90": 23.165644049541175
+      },
+      "calcaneus_r": {
+        "mae": 3.78751764257731,
+        "rmse": 4.653422943029502,
+        "bias": 2.7873210747541854,
+        "crps": 2.7912043571777483,
+        "coverage50": 0.5,
+        "width50": 6.317543069498574,
+        "coverage90": 0.85,
+        "width90": 11.417243149435587,
+        "linearQuantileCoverage90": 0.7,
+        "linearQuantileWidth90": 10.14649885300577
+      },
+      "talus_r": {
+        "mae": 3.9270761841949833,
+        "rmse": 5.020717979612724,
+        "bias": 2.7244592253486433,
+        "crps": 2.94381348777715,
+        "coverage50": 0.45,
+        "width50": 5.333716172562399,
+        "coverage90": 0.9,
+        "width90": 15.429877518754282,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.357688750679838
+      },
+      "patella_r": {
+        "mae": 4.054534612870549,
+        "rmse": 4.527264148371141,
+        "bias": 1.904436897231972,
+        "crps": 2.598850439476405,
+        "coverage50": 0.15,
+        "width50": 5.464794438624453,
+        "coverage90": 0.8,
+        "width90": 15.467144548578233,
+        "linearQuantileCoverage90": 0.5,
+        "linearQuantileWidth90": 11.199427261036607
+      }
+    },
+    "jitter": {
+      "hip_width": {
+        "mae": 7.37480961242463,
+        "rmse": 10.946357971702957,
+        "bias": 0.17639739088172063,
+        "crps": 6.0640987726668065,
+        "coverage50": 0.5,
+        "width50": 8.406578395112806,
+        "coverage90": 0.9,
+        "width90": 49.167174177435626,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 36.821969056349836
+      },
+      "pelvis_width": {
+        "mae": 11.112733328675066,
+        "rmse": 13.648836377365367,
+        "bias": -0.7499453569838025,
+        "crps": 8.044773326454653,
+        "coverage50": 0.55,
+        "width50": 20.96549361511402,
+        "coverage90": 0.95,
+        "width90": 44.56295556682015,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 41.11954903891908
+      },
+      "thigh": {
+        "mae": 3.6070154494702225,
+        "rmse": 4.6860237319594455,
+        "bias": -0.1804753462829325,
+        "crps": 2.6601413082193055,
+        "coverage50": 0.5,
+        "width50": 5.620244155376764,
+        "coverage90": 0.9,
+        "width90": 18.4041751307869,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 13.41241638615999
+      },
+      "shank": {
+        "mae": 7.16825746271972,
+        "rmse": 8.881618738423859,
+        "bias": -0.3096548552206855,
+        "crps": 5.178590333486278,
+        "coverage50": 0.5,
+        "width50": 10.420316227585715,
+        "coverage90": 0.9,
+        "width90": 32.9196510654687,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 24.95397349499225
+      },
+      "femur_l": {
+        "mae": 4.50773031299444,
+        "rmse": 5.714197134297646,
+        "bias": -0.2184900016225896,
+        "crps": 3.37967418122435,
+        "coverage50": 0.5,
+        "width50": 7.865737351875848,
+        "coverage90": 0.9,
+        "width90": 23.54764649418285,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 14.875620754715277
+      },
+      "tibia_r": {
+        "mae": 8.399607172205402,
+        "rmse": 10.998708502954415,
+        "bias": -0.3113635163085064,
+        "crps": 6.534163282106761,
+        "coverage50": 0.5,
+        "width50": 13.311252287749914,
+        "coverage90": 0.9,
+        "width90": 40.85784171726256,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 32.834956757398245
+      },
+      "tibia_l": {
+        "mae": 6.975594184197254,
+        "rmse": 8.78084830734223,
+        "bias": -0.27641876899468515,
+        "crps": 5.272265799029711,
+        "coverage50": 0.5,
+        "width50": 11.554518188697802,
+        "coverage90": 0.9,
+        "width90": 30.844495773909227,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 27.46145740700955
+      },
+      "fibula_r": {
+        "mae": 6.765686770215979,
+        "rmse": 8.25515815270159,
+        "bias": -0.4047068468754958,
+        "crps": 4.861562027728174,
+        "coverage50": 0.5,
+        "width50": 12.292960013664603,
+        "coverage90": 0.9,
+        "width90": 28.446197852855096,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 23.40183389941038
+      },
+      "calcaneus_r": {
+        "mae": 3.1270184849732656,
+        "rmse": 3.6831351058622204,
+        "bias": -0.17367508208820653,
+        "crps": 2.2240169542417725,
+        "coverage50": 0.5,
+        "width50": 6.329094856594102,
+        "coverage90": 0.9,
+        "width90": 11.956418440956025,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 10.303166431890006
+      },
+      "talus_r": {
+        "mae": 3.399639911959457,
+        "rmse": 4.17219452390865,
+        "bias": -0.09094628600684977,
+        "crps": 2.4779566470577477,
+        "coverage50": 0.45,
+        "width50": 5.255923180390533,
+        "coverage90": 0.9,
+        "width90": 15.37455540024346,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.716873641948906
+      },
+      "patella_r": {
+        "mae": 3.3533567378012266,
+        "rmse": 4.137115244284886,
+        "bias": -0.04759049024580016,
+        "crps": 2.2865561014137015,
+        "coverage50": 0.5,
+        "width50": 5.549181267521613,
+        "coverage90": 0.9,
+        "width90": 15.270728322961087,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 11.104913470971319
+      }
+    }
+  },
+  "ratio": {
+    "mean": {
+      "hip_width": {
+        "mae": 0.025817793429274333,
+        "rmse": 0.03227661963953177,
+        "bias": 3.8857805861880476e-17,
+        "crps": 0.018960063295045203,
+        "coverage50": 0.5,
+        "width50": 0.05166177744475253,
+        "coverage90": 0.9,
+        "width90": 0.12327155429534709,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.08192279258284171
+      },
+      "pelvis_width": {
+        "mae": 0.03517571890884768,
+        "rmse": 0.04573469827782685,
+        "bias": -8.326672684688674e-17,
+        "crps": 0.026842472093613862,
+        "coverage50": 0.5,
+        "width50": 0.05717338277437948,
+        "coverage90": 0.9,
+        "width90": 0.17663142782998612,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.13289819889565208
+      },
+      "thigh": {
+        "mae": 0.008954653798054518,
+        "rmse": 0.012623665645827493,
+        "bias": 2.7755575615628914e-17,
+        "crps": 0.00657366992372496,
+        "coverage50": 0.5,
+        "width50": 0.009765480975067853,
+        "coverage90": 0.9,
+        "width90": 0.055638719912794746,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.028209460896406337
+      },
+      "shank": {
+        "mae": 0.016609168020696563,
+        "rmse": 0.021045462105663434,
+        "bias": 1.1102230246251566e-17,
+        "crps": 0.01229343266847037,
+        "coverage50": 0.5,
+        "width50": 0.02576454224473243,
+        "coverage90": 0.9,
+        "width90": 0.08545059973746566,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.058256155825215
+      },
+      "femur_l": {
+        "mae": 0.010791583253402704,
+        "rmse": 0.015077439636099142,
+        "bias": 1.554312234475219e-16,
+        "crps": 0.007999899619955377,
+        "coverage50": 0.5,
+        "width50": 0.015457215460385282,
+        "coverage90": 0.9,
+        "width90": 0.06688628892146212,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.032451612713286386
+      },
+      "tibia_r": {
+        "mae": 0.018425263401593152,
+        "rmse": 0.02308135712600836,
+        "bias": -1.554312234475219e-16,
+        "crps": 0.013661746347226205,
+        "coverage50": 0.5,
+        "width50": 0.03445814293376581,
+        "coverage90": 0.9,
+        "width90": 0.09163244056820244,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.06386255407054578
+      },
+      "tibia_l": {
+        "mae": 0.014858106178500285,
+        "rmse": 0.017973306013037035,
+        "bias": -8.881784197001253e-17,
+        "crps": 0.01074010983837612,
+        "coverage50": 0.5,
+        "width50": 0.028431491472923814,
+        "coverage90": 0.9,
+        "width90": 0.058020791969947784,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.05202636362330415
+      },
+      "fibula_r": {
+        "mae": 0.013698695400168898,
+        "rmse": 0.01785447968951942,
+        "bias": 1.609823385706477e-16,
+        "crps": 0.010414895901735454,
+        "coverage50": 0.5,
+        "width50": 0.028708798686953085,
+        "coverage90": 0.9,
+        "width90": 0.0682058451062437,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.04657029589569433
+      },
+      "calcaneus_r": {
+        "mae": 0.007186454908734161,
+        "rmse": 0.009049887356991802,
+        "bias": 5.551115123125783e-18,
+        "crps": 0.005306808102002017,
+        "coverage50": 0.5,
+        "width50": 0.011368403772388604,
+        "coverage90": 0.9,
+        "width90": 0.03417136334263086,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.02676185336896486
+      },
+      "talus_r": {
+        "mae": 0.006928788151228847,
+        "rmse": 0.008951075975610805,
+        "bias": -1.457167719820518e-17,
+        "crps": 0.005298970015867757,
+        "coverage50": 0.5,
+        "width50": 0.011868640147037632,
+        "coverage90": 0.9,
+        "width90": 0.033452671310264144,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.02496829277477968
+      },
+      "patella_r": {
+        "mae": 0.007507240099887183,
+        "rmse": 0.00952796842608287,
+        "bias": -6.938893903907229e-19,
+        "crps": 0.005128742748527938,
+        "coverage50": 0.5,
+        "width50": 0.009017536493740895,
+        "coverage90": 0.9,
+        "width90": 0.03417529093300356,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.025700429297017945
+      }
+    },
+    "contour": {
+      "hip_width": {
+        "mae": 0.027110029772478738,
+        "rmse": 0.03290518677711429,
+        "bias": -0.00015356929372009332,
+        "crps": 0.019584001244908538,
+        "coverage50": 0.5,
+        "width50": 0.05349138897376141,
+        "coverage90": 0.9,
+        "width90": 0.12533814552058314,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.08271372959245778
+      },
+      "pelvis_width": {
+        "mae": 0.036523408633067876,
+        "rmse": 0.04468905017503334,
+        "bias": -0.0017694782188609648,
+        "crps": 0.02650920954591795,
+        "coverage50": 0.5,
+        "width50": 0.06619411393865811,
+        "coverage90": 0.9,
+        "width90": 0.16965826030980943,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.12434303241644573
+      },
+      "thigh": {
+        "mae": 0.0077659097677822255,
+        "rmse": 0.010337787903741513,
+        "bias": -0.0005013479404508192,
+        "crps": 0.005904610754052975,
+        "coverage50": 0.5,
+        "width50": 0.012964932873081153,
+        "coverage90": 0.9,
+        "width90": 0.03915612901545689,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.029646455699775386
+      },
+      "shank": {
+        "mae": 0.015117572113325206,
+        "rmse": 0.018312395949526945,
+        "bias": -0.00034430578900349615,
+        "crps": 0.010548416132457035,
+        "coverage50": 0.5,
+        "width50": 0.022343921001584673,
+        "coverage90": 0.9,
+        "width90": 0.06414214365486189,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.05098099603052704
+      },
+      "femur_l": {
+        "mae": 0.01067886752968623,
+        "rmse": 0.013662775587585671,
+        "bias": -0.0008869083490202989,
+        "crps": 0.007775614758586446,
+        "coverage50": 0.5,
+        "width50": 0.020167451958003006,
+        "coverage90": 0.9,
+        "width90": 0.055444442411269425,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.032062599387594995
+      },
+      "tibia_r": {
+        "mae": 0.017030356032789046,
+        "rmse": 0.022197723806261938,
+        "bias": 5.733007350139929e-05,
+        "crps": 0.01321172328422733,
+        "coverage50": 0.5,
+        "width50": 0.02827154614867793,
+        "coverage90": 0.9,
+        "width90": 0.0860321329367695,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.06288795199125247
+      },
+      "tibia_l": {
+        "mae": 0.013976879204609882,
+        "rmse": 0.017352617509997316,
+        "bias": -8.41301075658607e-05,
+        "crps": 0.010375854815380904,
+        "coverage50": 0.5,
+        "width50": 0.02343581305441776,
+        "coverage90": 0.9,
+        "width90": 0.05794993610807275,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.05200493816909528
+      },
+      "fibula_r": {
+        "mae": 0.013601959073029374,
+        "rmse": 0.017019634425734242,
+        "bias": -0.000551793937380779,
+        "crps": 0.010066388073672895,
+        "coverage50": 0.5,
+        "width50": 0.026429335247040213,
+        "coverage90": 0.9,
+        "width90": 0.05696371444728018,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 0.046800159627259544
+      },
+      "calcaneus_r": {
+        "mae": 0.007267250203765939,
+        "rmse": 0.008971610275404465,
+        "bias": -0.00037842896545122324,
+        "crps": 0.005334146244300193,
+        "coverage50": 0.5,
+        "width50": 0.010848726603323793,
+        "coverage90": 0.9,
+        "width90": 0.03225895362904687,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.028394705051352175
+      },
+      "talus_r": {
+        "mae": 0.006623189463757692,
+        "rmse": 0.008391895326427427,
+        "bias": -2.216747460093496e-05,
+        "crps": 0.004952439163244794,
+        "coverage50": 0.5,
+        "width50": 0.010180207658065868,
+        "coverage90": 0.9,
+        "width90": 0.032223483960882496,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.02296155896771254
+      },
+      "patella_r": {
+        "mae": 0.0070960339684339735,
+        "rmse": 0.008929207958905583,
+        "bias": -2.6018724394449855e-07,
+        "crps": 0.004839730137671592,
+        "coverage50": 0.5,
+        "width50": 0.00969956092558066,
+        "coverage90": 0.9,
+        "width90": 0.032750816486682544,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.02378810556731787
+      }
+    },
+    "swapped": {
+      "hip_width": {
+        "mae": 0.028121001751712688,
+        "rmse": 0.03417476520466932,
+        "bias": -0.0017749128329412917,
+        "crps": 0.020152828589869314,
+        "coverage50": 0.45,
+        "width50": 0.05997444339849569,
+        "coverage90": 0.9,
+        "width90": 0.13306760543392926,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 0.10523783290868927
+      },
+      "pelvis_width": {
+        "mae": 0.03638766255046736,
+        "rmse": 0.04777820078662892,
+        "bias": -0.00041443204831389526,
+        "crps": 0.02839186423609428,
+        "coverage50": 0.55,
+        "width50": 0.06446215162463931,
+        "coverage90": 0.9,
+        "width90": 0.17651871745848358,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.13809771997412973
+      },
+      "thigh": {
+        "mae": 0.008402612971763913,
+        "rmse": 0.011344368527960365,
+        "bias": 0.0006268192698663411,
+        "crps": 0.006188026158314007,
+        "coverage50": 0.55,
+        "width50": 0.011792965156032486,
+        "coverage90": 0.9,
+        "width90": 0.05679806324257133,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 0.03190372565513076
+      },
+      "shank": {
+        "mae": 0.016833852002041284,
+        "rmse": 0.020826013618825554,
+        "bias": 0.0007485161301001187,
+        "crps": 0.012294778107800842,
+        "coverage50": 0.45,
+        "width50": 0.0284511245324758,
+        "coverage90": 0.9,
+        "width90": 0.08755371033877378,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.05924430105300067
+      },
+      "femur_l": {
+        "mae": 0.011465665046729124,
+        "rmse": 0.017712999043165714,
+        "bias": -0.00031213962580336487,
+        "crps": 0.008941646222098254,
+        "coverage50": 0.5,
+        "width50": 0.01558245610225279,
+        "coverage90": 0.9,
+        "width90": 0.06894539078984081,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 0.034093095398773345
+      },
+      "tibia_r": {
+        "mae": 0.019219227052030663,
+        "rmse": 0.0239785559827518,
+        "bias": 0.0008242485066463745,
+        "crps": 0.014333314046252422,
+        "coverage50": 0.5,
+        "width50": 0.03540715116109124,
+        "coverage90": 0.9,
+        "width90": 0.0939604121457375,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.06638444000816353
+      },
+      "tibia_l": {
+        "mae": 0.015150364868019489,
+        "rmse": 0.018379187596208282,
+        "bias": 0.0006121739336042709,
+        "crps": 0.010990135220375077,
+        "coverage50": 0.5,
+        "width50": 0.029444598734393902,
+        "coverage90": 0.85,
+        "width90": 0.05937344560714488,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.054777021186303655
+      },
+      "fibula_r": {
+        "mae": 0.012691465055410378,
+        "rmse": 0.01642555996296616,
+        "bias": 0.0010343639985620269,
+        "crps": 0.009606769310185682,
+        "coverage50": 0.5,
+        "width50": 0.030087670290055085,
+        "coverage90": 0.95,
+        "width90": 0.07039900504811407,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.05040664528149548
+      },
+      "calcaneus_r": {
+        "mae": 0.007189650599081827,
+        "rmse": 0.009328289638853082,
+        "bias": -9.831645705728336e-05,
+        "crps": 0.005453692821568952,
+        "coverage50": 0.55,
+        "width50": 0.012306400110809568,
+        "coverage90": 0.9,
+        "width90": 0.03427180983343345,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.028403212816786743
+      },
+      "talus_r": {
+        "mae": 0.006910950997561756,
+        "rmse": 0.008843733415049964,
+        "bias": -8.302510535633314e-05,
+        "crps": 0.005296245893700345,
+        "coverage50": 0.45,
+        "width50": 0.012130103560432693,
+        "coverage90": 0.9,
+        "width90": 0.03421837308889823,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.02495335826502777
+      },
+      "patella_r": {
+        "mae": 0.007433293763593354,
+        "rmse": 0.009610060070264095,
+        "bias": -6.863789220781028e-05,
+        "crps": 0.00519459240117035,
+        "coverage50": 0.55,
+        "width50": 0.009802735309733676,
+        "coverage90": 0.9,
+        "width90": 0.03486144679881844,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.026509695145439514
+      }
+    },
+    "plus10": {
+      "hip_width": {
+        "mae": 0.027372821591571766,
+        "rmse": 0.03294900306783094,
+        "bias": -0.0012776226939112622,
+        "crps": 0.01960426957542666,
+        "coverage50": 0.5,
+        "width50": 0.05317272024183861,
+        "coverage90": 0.9,
+        "width90": 0.12537111002523232,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.08259462230645713
+      },
+      "pelvis_width": {
+        "mae": 0.03664945325141714,
+        "rmse": 0.04488563511452761,
+        "bias": -0.0034070007036813175,
+        "crps": 0.0266027311331938,
+        "coverage50": 0.5,
+        "width50": 0.0665030885068734,
+        "coverage90": 0.9,
+        "width90": 0.1696269081821275,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.12375817192637653
+      },
+      "thigh": {
+        "mae": 0.008055286705025238,
+        "rmse": 0.010604636477713264,
+        "bias": -0.0007486518961443978,
+        "crps": 0.006161082082110863,
+        "coverage50": 0.55,
+        "width50": 0.013043328700707197,
+        "coverage90": 0.9,
+        "width90": 0.03927589542830981,
+        "linearQuantileCoverage90": 0.75,
+        "linearQuantileWidth90": 0.029552978240479533
+      },
+      "shank": {
+        "mae": 0.014908949581327324,
+        "rmse": 0.01818031025805351,
+        "bias": -6.708760775698819e-05,
+        "crps": 0.010527591971102325,
+        "coverage50": 0.55,
+        "width50": 0.022445454967676932,
+        "coverage90": 0.9,
+        "width90": 0.06407010976683956,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.051334466438362016
+      },
+      "femur_l": {
+        "mae": 0.010752911215088534,
+        "rmse": 0.013798957601249204,
+        "bias": -0.0014526181429347917,
+        "crps": 0.007942463929160756,
+        "coverage50": 0.5,
+        "width50": 0.020102549301395673,
+        "coverage90": 0.9,
+        "width90": 0.055099488237486206,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.03213980090658135
+      },
+      "tibia_r": {
+        "mae": 0.017111488342258847,
+        "rmse": 0.022184749824690826,
+        "bias": 0.00016912295640897912,
+        "crps": 0.013224236814614692,
+        "coverage50": 0.5,
+        "width50": 0.02837735338898146,
+        "coverage90": 0.9,
+        "width90": 0.08584505339262768,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.06324403598940054
+      },
+      "tibia_l": {
+        "mae": 0.013972886197624695,
+        "rmse": 0.017303892008984852,
+        "bias": -7.799182228945267e-05,
+        "crps": 0.010374286931058425,
+        "coverage50": 0.5,
+        "width50": 0.02353757668772493,
+        "coverage90": 0.9,
+        "width90": 0.057982172458720935,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.05233393096378671
+      },
+      "fibula_r": {
+        "mae": 0.013499919331770893,
+        "rmse": 0.016902429819457537,
+        "bias": -0.00040669137580530147,
+        "crps": 0.010038193785034778,
+        "coverage50": 0.5,
+        "width50": 0.0265526932262522,
+        "coverage90": 0.9,
+        "width90": 0.05705621259862599,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 0.047232673295811836
+      },
+      "calcaneus_r": {
+        "mae": 0.007307561261095184,
+        "rmse": 0.0090584377241529,
+        "bias": -0.0003451753356096751,
+        "crps": 0.005383555410853507,
+        "coverage50": 0.55,
+        "width50": 0.010933128772609298,
+        "coverage90": 0.9,
+        "width90": 0.03235358909573427,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.02852181955407209
+      },
+      "talus_r": {
+        "mae": 0.00660476978373285,
+        "rmse": 0.008441299363341665,
+        "bias": 5.783382107899873e-05,
+        "crps": 0.0049728355496523515,
+        "coverage50": 0.5,
+        "width50": 0.010140352611349799,
+        "coverage90": 0.9,
+        "width90": 0.03219480963544847,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.023050134714585578
+      },
+      "patella_r": {
+        "mae": 0.007265997891321227,
+        "rmse": 0.008988283024866215,
+        "bias": 0.0003251648216712318,
+        "crps": 0.004885526741098748,
+        "coverage50": 0.45,
+        "width50": 0.009731103575156174,
+        "coverage90": 0.9,
+        "width90": 0.03270090133434983,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.02389507317650761
+      }
+    },
+    "minus10": {
+      "hip_width": {
+        "mae": 0.026806765813514204,
+        "rmse": 0.03289395059369878,
+        "bias": 0.0010930499905261488,
+        "crps": 0.019569638523055554,
+        "coverage50": 0.5,
+        "width50": 0.05384618298291547,
+        "coverage90": 0.9,
+        "width90": 0.12536093107491217,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.08289646811482539
+      },
+      "pelvis_width": {
+        "mae": 0.036477637857671795,
+        "rmse": 0.04464245186146873,
+        "bias": -0.0002721330476135431,
+        "crps": 0.02647033961659509,
+        "coverage50": 0.5,
+        "width50": 0.06588183139315837,
+        "coverage90": 0.9,
+        "width90": 0.1698396338490625,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.1247447242360549
+      },
+      "thigh": {
+        "mae": 0.0075871459382957475,
+        "rmse": 0.010184663410343305,
+        "bias": -0.00011188351831716847,
+        "crps": 0.005695103743990638,
+        "coverage50": 0.5,
+        "width50": 0.012860331496677424,
+        "coverage90": 0.95,
+        "width90": 0.03891011403267683,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 0.029759328938951203
+      },
+      "shank": {
+        "mae": 0.015324071605796042,
+        "rmse": 0.018510099262109135,
+        "bias": -0.000494447783830998,
+        "crps": 0.010643501117196415,
+        "coverage50": 0.45,
+        "width50": 0.022291513302731082,
+        "coverage90": 0.9,
+        "width90": 0.06420815284406518,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.05063098831749783
+      },
+      "femur_l": {
+        "mae": 0.010634729225532557,
+        "rmse": 0.013681115505265679,
+        "bias": -0.00015418362877156477,
+        "crps": 0.007687049572482371,
+        "coverage50": 0.5,
+        "width50": 0.020159545758627793,
+        "coverage90": 0.9,
+        "width90": 0.055787793575457933,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.03200916641269905
+      },
+      "tibia_r": {
+        "mae": 0.016859831079920135,
+        "rmse": 0.02220514426184092,
+        "bias": -4.8913114345222605e-05,
+        "crps": 0.013165744444788246,
+        "coverage50": 0.5,
+        "width50": 0.02821109827096515,
+        "coverage90": 0.9,
+        "width90": 0.0863443827639976,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.06252831135564509
+      },
+      "tibia_l": {
+        "mae": 0.01396323555296763,
+        "rmse": 0.017413430365615174,
+        "bias": -2.769757332352074e-05,
+        "crps": 0.010388528247360427,
+        "coverage50": 0.5,
+        "width50": 0.023378495042253856,
+        "coverage90": 0.9,
+        "width90": 0.05789869504217322,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.0517274832975686
+      },
+      "fibula_r": {
+        "mae": 0.013639912229229495,
+        "rmse": 0.017146180823696743,
+        "bias": -0.0006126265051606461,
+        "crps": 0.010090260156104596,
+        "coverage50": 0.5,
+        "width50": 0.02631809477633489,
+        "coverage90": 0.9,
+        "width90": 0.056888542996307565,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.046283891659583576
+      },
+      "calcaneus_r": {
+        "mae": 0.0072402075055205285,
+        "rmse": 0.008903667867400437,
+        "bias": -0.0004893912857741198,
+        "crps": 0.00529083338049022,
+        "coverage50": 0.5,
+        "width50": 0.010750599808702807,
+        "coverage90": 0.9,
+        "width90": 0.03220591876822891,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.02817098559797516
+      },
+      "talus_r": {
+        "mae": 0.0066568325282059925,
+        "rmse": 0.00836070621885415,
+        "bias": -0.0002333404609523658,
+        "crps": 0.004941647552274573,
+        "coverage50": 0.5,
+        "width50": 0.0102391653281974,
+        "coverage90": 0.9,
+        "width90": 0.03227900607773449,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.02289186074332749
+      },
+      "patella_r": {
+        "mae": 0.006868299502329275,
+        "rmse": 0.00890835340274273,
+        "bias": -0.0004841062877869784,
+        "crps": 0.0048336679261555765,
+        "coverage50": 0.55,
+        "width50": 0.009683293622905275,
+        "coverage90": 0.9,
+        "width90": 0.03279543015970911,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.023707602279163423
+      }
+    },
+    "tilt10": {
+      "hip_width": {
+        "mae": 0.028671733240137016,
+        "rmse": 0.033687567728126366,
+        "bias": -0.006895362527719317,
+        "crps": 0.02009486506877119,
+        "coverage50": 0.55,
+        "width50": 0.05360772667673617,
+        "coverage90": 0.9,
+        "width90": 0.1241672076575399,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.08286070220035782
+      },
+      "pelvis_width": {
+        "mae": 0.03706349755702319,
+        "rmse": 0.04588498416079551,
+        "bias": -0.012475303569865936,
+        "crps": 0.026815071355001975,
+        "coverage50": 0.55,
+        "width50": 0.06633814000019497,
+        "coverage90": 0.95,
+        "width90": 0.16787390580560388,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.12511096438015118
+      },
+      "thigh": {
+        "mae": 0.020064662971008868,
+        "rmse": 0.02341999647935625,
+        "bias": -0.017783101164519782,
+        "crps": 0.01592181911281938,
+        "coverage50": 0.15,
+        "width50": 0.012946194161903962,
+        "coverage90": 0.75,
+        "width90": 0.039321540376449464,
+        "linearQuantileCoverage90": 0.5,
+        "linearQuantileWidth90": 0.029773316407772914
+      },
+      "shank": {
+        "mae": 0.02255312435805664,
+        "rmse": 0.02696245290553419,
+        "bias": -0.017339306212461558,
+        "crps": 0.01571030626178658,
+        "coverage50": 0.2,
+        "width50": 0.02227338187016199,
+        "coverage90": 0.6,
+        "width90": 0.06420362405863514,
+        "linearQuantileCoverage90": 0.55,
+        "linearQuantileWidth90": 0.05096096469105541
+      },
+      "femur_l": {
+        "mae": 0.022556605971830845,
+        "rmse": 0.02573803469511702,
+        "bias": -0.020525793164166785,
+        "crps": 0.017342391092998143,
+        "coverage50": 0.25,
+        "width50": 0.020089367359170867,
+        "coverage90": 0.8,
+        "width90": 0.05546315185765065,
+        "linearQuantileCoverage90": 0.4,
+        "linearQuantileWidth90": 0.032066747929943344
+      },
+      "tibia_r": {
+        "mae": 0.02363320649332354,
+        "rmse": 0.029564489713128472,
+        "bias": -0.015219894474559108,
+        "crps": 0.017468115177311946,
+        "coverage50": 0.5,
+        "width50": 0.028365716379127076,
+        "coverage90": 0.85,
+        "width90": 0.0853545056401058,
+        "linearQuantileCoverage90": 0.7,
+        "linearQuantileWidth90": 0.06273882544467253
+      },
+      "tibia_l": {
+        "mae": 0.021177535107812357,
+        "rmse": 0.025910372428125602,
+        "bias": -0.015958202293013885,
+        "crps": 0.015196192247491724,
+        "coverage50": 0.25,
+        "width50": 0.023493899598908956,
+        "coverage90": 0.75,
+        "width90": 0.05778282713124605,
+        "linearQuantileCoverage90": 0.65,
+        "linearQuantileWidth90": 0.0518376673771773
+      },
+      "fibula_r": {
+        "mae": 0.020447623457039293,
+        "rmse": 0.024860472224541602,
+        "bias": -0.01631375567208409,
+        "crps": 0.01443337479718447,
+        "coverage50": 0.3,
+        "width50": 0.02648057595889622,
+        "coverage90": 0.7,
+        "width90": 0.05707098048691872,
+        "linearQuantileCoverage90": 0.65,
+        "linearQuantileWidth90": 0.04687214719483996
+      },
+      "calcaneus_r": {
+        "mae": 0.007413449539435404,
+        "rmse": 0.009307851661933755,
+        "bias": -0.0036428765938848833,
+        "crps": 0.005498694143651568,
+        "coverage50": 0.45,
+        "width50": 0.010875032743921213,
+        "coverage90": 0.95,
+        "width90": 0.03219324351180099,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.02838551158824617
+      },
+      "talus_r": {
+        "mae": 0.007085417772509935,
+        "rmse": 0.008655729649648931,
+        "bias": -0.0023095813154838927,
+        "crps": 0.005105204331960957,
+        "coverage50": 0.35,
+        "width50": 0.010151886040448824,
+        "coverage90": 0.9,
+        "width90": 0.03190884050859876,
+        "linearQuantileCoverage90": 0.75,
+        "linearQuantileWidth90": 0.022916642789875194
+      },
+      "patella_r": {
+        "mae": 0.006538961331829745,
+        "rmse": 0.009145278481277563,
+        "bias": -0.0014505543182331277,
+        "crps": 0.00501790892601548,
+        "coverage50": 0.65,
+        "width50": 0.009676719376769435,
+        "coverage90": 0.9,
+        "width90": 0.032686476442552216,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.023748755754681126
+      }
+    },
+    "tilt-10": {
+      "hip_width": {
+        "mae": 0.02747926763879962,
+        "rmse": 0.033714556191717274,
+        "bias": -0.0020185272449360497,
+        "crps": 0.019896953748385116,
+        "coverage50": 0.5,
+        "width50": 0.053404034595980865,
+        "coverage90": 0.9,
+        "width90": 0.12585631405375836,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.08253910283516062
+      },
+      "pelvis_width": {
+        "mae": 0.03722362658535166,
+        "rmse": 0.04715255799179017,
+        "bias": -0.0041191129483562905,
+        "crps": 0.027660527200840574,
+        "coverage50": 0.5,
+        "width50": 0.06584925276762718,
+        "coverage90": 0.9,
+        "width90": 0.17038689257684192,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.12477549129652732
+      },
+      "thigh": {
+        "mae": 0.009180005490761095,
+        "rmse": 0.016374488681562997,
+        "bias": -0.005847252307203637,
+        "crps": 0.007584096587097557,
+        "coverage50": 0.6,
+        "width50": 0.012990571148952346,
+        "coverage90": 0.95,
+        "width90": 0.03897278345823446,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 0.02949163156573676
+      },
+      "shank": {
+        "mae": 0.02012576979090518,
+        "rmse": 0.022664845878839417,
+        "bias": -0.005731898278666159,
+        "crps": 0.013293242690364106,
+        "coverage50": 0.2,
+        "width50": 0.022318726019314304,
+        "coverage90": 0.8,
+        "width90": 0.06409487503105589,
+        "linearQuantileCoverage90": 0.7,
+        "linearQuantileWidth90": 0.05100411973245249
+      },
+      "femur_l": {
+        "mae": 0.014140396242445513,
+        "rmse": 0.021262165224032552,
+        "bias": -0.0063445874922640364,
+        "crps": 0.010654034892443272,
+        "coverage50": 0.45,
+        "width50": 0.020081066190324674,
+        "coverage90": 0.9,
+        "width90": 0.055537348620402896,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.03207622885371591
+      },
+      "tibia_r": {
+        "mae": 0.020384233462629596,
+        "rmse": 0.024509484788904048,
+        "bias": -0.005368934068991649,
+        "crps": 0.01455065422199418,
+        "coverage50": 0.3,
+        "width50": 0.02811297122476884,
+        "coverage90": 0.9,
+        "width90": 0.08608086148907537,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.06304430283237035
+      },
+      "tibia_l": {
+        "mae": 0.017975125163905682,
+        "rmse": 0.020706536122629685,
+        "bias": -0.0052569363582306685,
+        "crps": 0.012492591366582068,
+        "coverage50": 0.35,
+        "width50": 0.023330565404185887,
+        "coverage90": 0.85,
+        "width90": 0.05824503302917874,
+        "linearQuantileCoverage90": 0.7,
+        "linearQuantileWidth90": 0.052109026676367166
+      },
+      "fibula_r": {
+        "mae": 0.01815775615557776,
+        "rmse": 0.021752499947199848,
+        "bias": -0.0055170284212196444,
+        "crps": 0.01247260527347986,
+        "coverage50": 0.4,
+        "width50": 0.026415197646992072,
+        "coverage90": 0.85,
+        "width90": 0.05688227654578467,
+        "linearQuantileCoverage90": 0.75,
+        "linearQuantileWidth90": 0.0467522520502781
+      },
+      "calcaneus_r": {
+        "mae": 0.007727725203012126,
+        "rmse": 0.009901753165269974,
+        "bias": -0.0012869383151747293,
+        "crps": 0.005749501254825833,
+        "coverage50": 0.6,
+        "width50": 0.0108437434347931,
+        "coverage90": 0.85,
+        "width90": 0.03238321353251124,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.028477797341115656
+      },
+      "talus_r": {
+        "mae": 0.006854887343683622,
+        "rmse": 0.008781961814259142,
+        "bias": -0.0006401711245507278,
+        "crps": 0.00515958832985496,
+        "coverage50": 0.4,
+        "width50": 0.010142432395237277,
+        "coverage90": 0.9,
+        "width90": 0.032395910422845384,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.022984022738148025
+      },
+      "patella_r": {
+        "mae": 0.00726271000470094,
+        "rmse": 0.009138112081535834,
+        "bias": -0.000530087479259532,
+        "crps": 0.0049500910190817945,
+        "coverage50": 0.55,
+        "width50": 0.009736134733398646,
+        "coverage90": 0.9,
+        "width90": 0.03267764706866622,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.023759160993596595
+      }
+    },
+    "scale95": {
+      "hip_width": {
+        "mae": 0.027110029772478738,
+        "rmse": 0.03290518677711429,
+        "bias": -0.00015356929372009332,
+        "crps": 0.019584001244908538,
+        "coverage50": 0.5,
+        "width50": 0.05349138897376141,
+        "coverage90": 0.9,
+        "width90": 0.12533814552058314,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.08271372959245778
+      },
+      "pelvis_width": {
+        "mae": 0.036523408633067876,
+        "rmse": 0.04468905017503334,
+        "bias": -0.0017694782188609648,
+        "crps": 0.026509209545917962,
+        "coverage50": 0.5,
+        "width50": 0.06619411393865812,
+        "coverage90": 0.9,
+        "width90": 0.16965826030980943,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.12434303241644573
+      },
+      "thigh": {
+        "mae": 0.007765909767782219,
+        "rmse": 0.010337787903741508,
+        "bias": -0.0005013479404508247,
+        "crps": 0.005904610754052975,
+        "coverage50": 0.5,
+        "width50": 0.012964932873081158,
+        "coverage90": 0.9,
+        "width90": 0.03915612901545689,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.029646455699775386
+      },
+      "shank": {
+        "mae": 0.015117572113325206,
+        "rmse": 0.018312395949526945,
+        "bias": -0.00034430578900349615,
+        "crps": 0.010548416132457035,
+        "coverage50": 0.5,
+        "width50": 0.022343921001584673,
+        "coverage90": 0.9,
+        "width90": 0.06414214365486189,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.05098099603052704
+      },
+      "femur_l": {
+        "mae": 0.01067886752968623,
+        "rmse": 0.013662775587585671,
+        "bias": -0.0008869083490202989,
+        "crps": 0.007775614758586446,
+        "coverage50": 0.5,
+        "width50": 0.020167451958003006,
+        "coverage90": 0.9,
+        "width90": 0.055444442411269425,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.032062599387594995
+      },
+      "tibia_r": {
+        "mae": 0.017030356032789053,
+        "rmse": 0.02219772380626194,
+        "bias": 5.733007350140484e-05,
+        "crps": 0.01321172328422733,
+        "coverage50": 0.5,
+        "width50": 0.02827154614867793,
+        "coverage90": 0.9,
+        "width90": 0.0860321329367695,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.06288795199125247
+      },
+      "tibia_l": {
+        "mae": 0.013976879204609882,
+        "rmse": 0.017352617509997316,
+        "bias": -8.41301075658607e-05,
+        "crps": 0.010375854815380904,
+        "coverage50": 0.5,
+        "width50": 0.02343581305441776,
+        "coverage90": 0.9,
+        "width90": 0.05794993610807275,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.05200493816909528
+      },
+      "fibula_r": {
+        "mae": 0.013601959073029374,
+        "rmse": 0.017019634425734242,
+        "bias": -0.000551793937380779,
+        "crps": 0.010066388073672895,
+        "coverage50": 0.5,
+        "width50": 0.026429335247040213,
+        "coverage90": 0.9,
+        "width90": 0.05696371444728018,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 0.046800159627259544
+      },
+      "calcaneus_r": {
+        "mae": 0.007267250203765939,
+        "rmse": 0.008971610275404465,
+        "bias": -0.00037842896545122324,
+        "crps": 0.005334146244300192,
+        "coverage50": 0.5,
+        "width50": 0.010848726603323793,
+        "coverage90": 0.9,
+        "width90": 0.03225895362904687,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.028394705051352175
+      },
+      "talus_r": {
+        "mae": 0.006623189463757692,
+        "rmse": 0.008391895326427427,
+        "bias": -2.216747460093496e-05,
+        "crps": 0.004952439163244794,
+        "coverage50": 0.5,
+        "width50": 0.01018020765806587,
+        "coverage90": 0.9,
+        "width90": 0.032223483960882496,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.02296155896771254
+      },
+      "patella_r": {
+        "mae": 0.007096033968433971,
+        "rmse": 0.008929207958905581,
+        "bias": -2.601872439431108e-07,
+        "crps": 0.004839730137671593,
+        "coverage50": 0.5,
+        "width50": 0.00969956092558066,
+        "coverage90": 0.9,
+        "width90": 0.032750816486682544,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.02378810556731787
+      }
+    },
+    "scale105": {
+      "hip_width": {
+        "mae": 0.027110029772478738,
+        "rmse": 0.03290518677711429,
+        "bias": -0.00015356929372009332,
+        "crps": 0.019584001244908538,
+        "coverage50": 0.5,
+        "width50": 0.05349138897376141,
+        "coverage90": 0.9,
+        "width90": 0.12533814552058314,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.08271372959245778
+      },
+      "pelvis_width": {
+        "mae": 0.03652340863306787,
+        "rmse": 0.044689050175033336,
+        "bias": -0.0017694782188609592,
+        "crps": 0.02650920954591795,
+        "coverage50": 0.5,
+        "width50": 0.06619411393865811,
+        "coverage90": 0.9,
+        "width90": 0.16965826030980943,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.12434303241644573
+      },
+      "thigh": {
+        "mae": 0.0077659097677822255,
+        "rmse": 0.010337787903741513,
+        "bias": -0.0005013479404508192,
+        "crps": 0.005904610754052975,
+        "coverage50": 0.5,
+        "width50": 0.012964932873081158,
+        "coverage90": 0.9,
+        "width90": 0.03915612901545689,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.029646455699775386
+      },
+      "shank": {
+        "mae": 0.015117572113325206,
+        "rmse": 0.018312395949526945,
+        "bias": -0.00034430578900349615,
+        "crps": 0.010548416132457035,
+        "coverage50": 0.5,
+        "width50": 0.022343921001584673,
+        "coverage90": 0.9,
+        "width90": 0.06414214365486189,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.05098099603052704
+      },
+      "femur_l": {
+        "mae": 0.01067886752968623,
+        "rmse": 0.013662775587585671,
+        "bias": -0.0008869083490202989,
+        "crps": 0.007775614758586446,
+        "coverage50": 0.5,
+        "width50": 0.020167451958003006,
+        "coverage90": 0.9,
+        "width90": 0.055444442411269425,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.032062599387594995
+      },
+      "tibia_r": {
+        "mae": 0.017030356032789053,
+        "rmse": 0.02219772380626194,
+        "bias": 5.733007350140484e-05,
+        "crps": 0.01321172328422733,
+        "coverage50": 0.5,
+        "width50": 0.02827154614867793,
+        "coverage90": 0.9,
+        "width90": 0.0860321329367695,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.06288795199125247
+      },
+      "tibia_l": {
+        "mae": 0.013976879204609882,
+        "rmse": 0.017352617509997316,
+        "bias": -8.41301075658607e-05,
+        "crps": 0.010375854815380904,
+        "coverage50": 0.5,
+        "width50": 0.023435813054417765,
+        "coverage90": 0.9,
+        "width90": 0.05794993610807275,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.05200493816909528
+      },
+      "fibula_r": {
+        "mae": 0.013601959073029374,
+        "rmse": 0.017019634425734242,
+        "bias": -0.000551793937380779,
+        "crps": 0.010066388073672895,
+        "coverage50": 0.5,
+        "width50": 0.026429335247040213,
+        "coverage90": 0.9,
+        "width90": 0.05696371444728018,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 0.046800159627259544
+      },
+      "calcaneus_r": {
+        "mae": 0.0072672502037659376,
+        "rmse": 0.008971610275404465,
+        "bias": -0.00037842896545122183,
+        "crps": 0.005334146244300193,
+        "coverage50": 0.5,
+        "width50": 0.01084872660332379,
+        "coverage90": 0.9,
+        "width90": 0.03225895362904687,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.028394705051352175
+      },
+      "talus_r": {
+        "mae": 0.006623189463757689,
+        "rmse": 0.008391895326427427,
+        "bias": -2.2167474600933572e-05,
+        "crps": 0.004952439163244794,
+        "coverage50": 0.5,
+        "width50": 0.010180207658065868,
+        "coverage90": 0.9,
+        "width90": 0.032223483960882496,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.02296155896771254
+      },
+      "patella_r": {
+        "mae": 0.007096033968433971,
+        "rmse": 0.008929207958905583,
+        "bias": -2.6018724394449855e-07,
+        "crps": 0.004839730137671592,
+        "coverage50": 0.5,
+        "width50": 0.00969956092558066,
+        "coverage90": 0.9,
+        "width90": 0.032750816486682544,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.02378810556731787
+      }
+    },
+    "jitter": {
+      "hip_width": {
+        "mae": 0.02709280806505828,
+        "rmse": 0.03293779894394536,
+        "bias": -0.00026433384759505795,
+        "crps": 0.0196054419883808,
+        "coverage50": 0.5,
+        "width50": 0.0534810537946825,
+        "coverage90": 0.9,
+        "width90": 0.12528704976238114,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.08270919085529715
+      },
+      "pelvis_width": {
+        "mae": 0.036574693343613275,
+        "rmse": 0.044747471536058646,
+        "bias": -0.001933330172486447,
+        "crps": 0.026548794113566844,
+        "coverage50": 0.5,
+        "width50": 0.06622487703379311,
+        "coverage90": 0.9,
+        "width90": 0.16959411616046247,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.12418466165726927
+      },
+      "thigh": {
+        "mae": 0.007768545209464644,
+        "rmse": 0.010316339024553554,
+        "bias": -0.0004596973154675721,
+        "crps": 0.005895411412650204,
+        "coverage50": 0.5,
+        "width50": 0.012963124186770453,
+        "coverage90": 0.9,
+        "width90": 0.03916167347931628,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.02964983880909281
+      },
+      "shank": {
+        "mae": 0.015106234565798377,
+        "rmse": 0.01831490477451087,
+        "bias": -0.00032351435823973487,
+        "crps": 0.010544953864039095,
+        "coverage50": 0.5,
+        "width50": 0.022326324876559472,
+        "coverage90": 0.9,
+        "width90": 0.06413939459619591,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.05096433288120252
+      },
+      "femur_l": {
+        "mae": 0.01065974436839585,
+        "rmse": 0.013685140455225103,
+        "bias": -0.0009133929598371671,
+        "crps": 0.007766247999993939,
+        "coverage50": 0.5,
+        "width50": 0.020176186745503068,
+        "coverage90": 0.9,
+        "width90": 0.05542533364490245,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.03206228639838828
+      },
+      "tibia_r": {
+        "mae": 0.017043123280309675,
+        "rmse": 0.022198926150033247,
+        "bias": 0.00010398159341010182,
+        "crps": 0.013211363979085141,
+        "coverage50": 0.5,
+        "width50": 0.02827810376516641,
+        "coverage90": 0.9,
+        "width90": 0.08605718805673421,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.06284924573537012
+      },
+      "tibia_l": {
+        "mae": 0.01395942675938056,
+        "rmse": 0.01735699373643856,
+        "bias": -4.541421705919757e-05,
+        "crps": 0.01037631121856156,
+        "coverage50": 0.5,
+        "width50": 0.023441289914695324,
+        "coverage90": 0.9,
+        "width90": 0.05791089514593846,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.05198595240912982
+      },
+      "fibula_r": {
+        "mae": 0.013567883389535861,
+        "rmse": 0.017007235713019143,
+        "bias": -0.0005176835303154048,
+        "crps": 0.010050547013537227,
+        "coverage50": 0.5,
+        "width50": 0.026415462635456237,
+        "coverage90": 0.9,
+        "width90": 0.05697621175354127,
+        "linearQuantileCoverage90": 0.9,
+        "linearQuantileWidth90": 0.04677985733930838
+      },
+      "calcaneus_r": {
+        "mae": 0.0073285013185478256,
+        "rmse": 0.009019087729500748,
+        "bias": -0.0004270393495996477,
+        "crps": 0.0053676259874279805,
+        "coverage50": 0.5,
+        "width50": 0.010846613207124343,
+        "coverage90": 0.9,
+        "width90": 0.03222112855579825,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.02837795113454043
+      },
+      "talus_r": {
+        "mae": 0.00664826063884152,
+        "rmse": 0.00842641029362308,
+        "bias": -6.709224344608259e-05,
+        "crps": 0.004970310497548353,
+        "coverage50": 0.5,
+        "width50": 0.010186973012372754,
+        "coverage90": 0.9,
+        "width90": 0.0322182871478551,
+        "linearQuantileCoverage90": 0.85,
+        "linearQuantileWidth90": 0.02295570554623161
+      },
+      "patella_r": {
+        "mae": 0.007102737816593874,
+        "rmse": 0.008945138157074933,
+        "bias": -4.427279165151593e-05,
+        "crps": 0.004846992280243324,
+        "coverage50": 0.5,
+        "width50": 0.009703740438067422,
+        "coverage90": 0.9,
+        "width90": 0.0327766196229849,
+        "linearQuantileCoverage90": 0.8,
+        "linearQuantileWidth90": 0.023804998421401817
+      }
+    }
+  }
+}
