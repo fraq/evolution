@@ -1,0 +1,309 @@
+{
+  "source_doi": "10.6084/m9.figshare.16530939.v4",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "versions": {
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "torch": "2.10.0"
+  },
+  "configuration": {
+    "phase_samples": 100,
+    "analysis_trial_speed_mps": {
+      "2": 0.7,
+      "5": 0.9,
+      "8": 1.1,
+      "11": 1.6,
+      "14": 1.8,
+      "16": 2.0,
+      "20": 1.25,
+      "21": 1.25,
+      "22": 1.25,
+      "32": 1.4
+    },
+    "excluded_trials": {
+      "6:21": "incomplete trial in the source",
+      "9:14": "synchronization error reported by the authors"
+    },
+    "example_speed_mps": 1.25,
+    "angle_rate_hz": 120,
+    "force_rate_hz": 1200,
+    "contact_threshold_n": 20.0,
+    "min_contact_s": 0.15,
+    "min_swing_s": 0.1,
+    "cycle_duration_range_s": [
+      0.55,
+      2.5
+    ],
+    "visible_contact_fraction_range": [
+      0.35,
+      0.85
+    ],
+    "ridge_l2": 0.7,
+    "layer_width": 24,
+    "attention_heads": 3,
+    "patch_size": 4,
+    "dropout": 0.1,
+    "neural_updates": 240,
+    "neural_batch_size": 32,
+    "neural_learning_rate": 0.002,
+    "neural_weight_decay": 0.005,
+    "seed": 19281,
+    "bootstrap_repetitions": 10000,
+    "phase_shift_audit_fraction": 0.2
+  },
+  "data_checks": {
+    "synchronized_trials": 88,
+    "trials_by_speed_mps": {
+      "0.7": 9,
+      "0.9": 9,
+      "1.1": 9,
+      "1.6": 9,
+      "1.8": 8,
+      "2.0": 9,
+      "1.25": 26,
+      "1.4": 9
+    },
+    "cycles_by_observed_side": {
+      "left": 352,
+      "right": 351
+    },
+    "video_first_sample_offset_ms_range": [
+      -2.5,
+      5.0
+    ],
+    "mean_first_left_grf_n": 18.04467419060794,
+    "mean_last_right_grf_n": 18.216007568619467,
+    "clock_source": "Only force under the observed leg; both legs sampled on that physical time grid.",
+    "opposite_contact_diagnostic_only": {
+      "left": {
+        "cycles_with_one_opposite_contact_onset": 352,
+        "opposite_onset_phase_mean": 0.5041193181818181,
+        "opposite_onset_phase_sd": 0.010117118808291872
+      },
+      "right": {
+        "cycles_with_one_opposite_contact_onset": 350,
+        "opposite_onset_phase_mean": 0.5055428571428572,
+        "opposite_onset_phase_sd": 0.009091520836783322
+      }
+    }
+  },
+  "participants": 9,
+  "evaluated_cycles": 703,
+  "split": "leave-one-person-out; all trials, strides, and both directions held together",
+  "joint_order": [
+    "hip_flexion",
+    "knee_flexion",
+    "ankle_dorsiflexion"
+  ],
+  "observed_side_order": [
+    "left",
+    "right"
+  ],
+  "scores": {
+    "mean_cycle": {
+      "mae_deg": 6.952254096107524,
+      "rmse_deg": 8.771432039223065,
+      "mae_by_joint_deg": [
+        11.475837252950278,
+        5.304455504705503,
+        4.076469530666791
+      ],
+      "mae_by_observed_side_deg": [
+        7.054986247697179,
+        6.84952194451787
+      ]
+    },
+    "half_cycle_mirror": {
+      "mae_deg": 2.9479452716858683,
+      "rmse_deg": 3.9119315785467297,
+      "mae_by_joint_deg": [
+        2.233854993091817,
+        3.6148933910543537,
+        2.9950874309114335
+      ],
+      "mae_by_observed_side_deg": [
+        2.9195781782283405,
+        2.9763123651433956
+      ]
+    },
+    "temporal_ridge": {
+      "mae_deg": 3.1903552588574433,
+      "rmse_deg": 4.118911926854336,
+      "mae_by_joint_deg": [
+        2.704341887849905,
+        3.745562953023613,
+        3.1211609356988115
+      ],
+      "mae_by_observed_side_deg": [
+        3.2720861385758417,
+        3.108624379139045
+      ]
+    },
+    "temporal_transformer": {
+      "mae_deg": 4.232567365484017,
+      "rmse_deg": 5.398486473913282,
+      "mae_by_joint_deg": [
+        3.919088502230898,
+        4.931336909881529,
+        3.8472766843396218
+      ],
+      "mae_by_observed_side_deg": [
+        4.30631158479944,
+        4.158823146168594
+      ]
+    }
+  },
+  "paired_mae_differences": {
+    "temporal_ridge_minus_mean_cycle": {
+      "mean_deg": -3.7618988372500812,
+      "participant_bootstrap_95pct_deg": [
+        -5.070976366772094,
+        -2.5143438612133484
+      ],
+      "participants_improved": 9
+    },
+    "temporal_ridge_minus_half_cycle_mirror": {
+      "mean_deg": 0.24240998717157536,
+      "participant_bootstrap_95pct_deg": [
+        -0.04235809801098473,
+        0.5304542171789415
+      ],
+      "participants_improved": 3
+    },
+    "temporal_transformer_minus_mean_cycle": {
+      "mean_deg": -2.7196867306235077,
+      "participant_bootstrap_95pct_deg": [
+        -4.109466549718138,
+        -1.3703970606597482
+      ],
+      "participants_improved": 9
+    },
+    "temporal_transformer_minus_half_cycle_mirror": {
+      "mean_deg": 1.2846220937981485,
+      "participant_bootstrap_95pct_deg": [
+        0.9292893546679858,
+        1.604699059637785
+      ],
+      "participants_improved": 0
+    },
+    "temporal_transformer_minus_temporal_ridge": {
+      "mean_deg": 1.0422121066265733,
+      "participant_bootstrap_95pct_deg": [
+        0.8714546623536896,
+        1.231247980298977
+      ],
+      "participants_improved": 0
+    }
+  },
+  "matched_unpaired_observer_audit": {
+    "mean_cycle": {
+      "mae_deg": 6.952254096107524,
+      "rmse_deg": 8.771432039223065,
+      "mae_by_joint_deg": [
+        11.475837252950278,
+        5.304455504705503,
+        4.076469530666791
+      ],
+      "mae_by_observed_side_deg": [
+        7.054986247697179,
+        6.84952194451787
+      ]
+    },
+    "half_cycle_mirror": {
+      "mae_deg": 8.908402168822045,
+      "rmse_deg": 11.709914992823109,
+      "mae_by_joint_deg": [
+        15.110800150531645,
+        6.3924086708288534,
+        5.221997685105639
+      ],
+      "mae_by_observed_side_deg": [
+        8.863793786406761,
+        8.953010551237334
+      ]
+    },
+    "temporal_ridge": {
+      "mae_deg": 8.169047325747476,
+      "rmse_deg": 10.89512109004423,
+      "mae_by_joint_deg": [
+        14.557665182714194,
+        5.633344236185684,
+        4.316132558342549
+      ],
+      "mae_by_observed_side_deg": [
+        8.168230180765425,
+        8.169864470729525
+      ]
+    },
+    "temporal_transformer": {
+      "mae_deg": 8.393906328184848,
+      "rmse_deg": 11.178476472100837,
+      "mae_by_joint_deg": [
+        14.828033617269746,
+        5.643153558481695,
+        4.710531808803094
+      ],
+      "mae_by_observed_side_deg": [
+        8.388794535724236,
+        8.399018120645458
+      ]
+    }
+  },
+  "phase_perturbation_audit": {
+    "shift_fraction": 0.2,
+    "scores": {
+      "mean_cycle": {
+        "mae_deg": 17.40061439720168,
+        "rmse_deg": 23.02685067695522,
+        "mae_by_joint_deg": [
+          17.816134214057445,
+          24.639739163912008,
+          9.745969813635588
+        ],
+        "mae_by_observed_side_deg": [
+          17.381086241028115,
+          17.420142553375243
+        ]
+      },
+      "half_cycle_mirror": {
+        "mae_deg": 2.9479452716858683,
+        "rmse_deg": 3.9119315785467297,
+        "mae_by_joint_deg": [
+          2.2338549930918172,
+          3.6148933910543537,
+          2.995087430911433
+        ],
+        "mae_by_observed_side_deg": [
+          2.91957817822834,
+          2.976312365143396
+        ]
+      },
+      "temporal_ridge": {
+        "mae_deg": 10.16063033164588,
+        "rmse_deg": 13.0008003565553,
+        "mae_by_joint_deg": [
+          11.536417367205171,
+          13.576325367648073,
+          5.3691482600843985
+        ],
+        "mae_by_observed_side_deg": [
+          10.189725733738477,
+          10.13153492955328
+        ]
+      },
+      "temporal_transformer": {
+        "mae_deg": 16.95492406040304,
+        "rmse_deg": 22.267207136708073,
+        "mae_by_joint_deg": [
+          18.134909097181165,
+          23.301757828898708,
+          9.42810525512925
+        ],
+        "mae_by_observed_side_deg": [
+          16.98902517031526,
+          16.920822950490827
+        ]
+      }
+    }
+  }
+}

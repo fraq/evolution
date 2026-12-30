@@ -1,0 +1,85 @@
+{
+  "title": "Biomechanics dataset of healthy human walking at various conditions",
+  "authors": [
+    "Emily Mundinger",
+    "Tim van der Zee"
+  ],
+  "doi": "10.6084/m9.figshare.16530939.v4",
+  "paper_doi": "10.1038/s41597-022-01817-1",
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "metadata_url": "https://api.datacite.org/dois/10.6084/m9.figshare.16530939.v4"
+  },
+  "files": [
+    {
+      "id": 35133781,
+      "name": "p1_5StridesData.mat",
+      "size": 84216165,
+      "computed_md5": "470283993cd5de385665e1de9428912a",
+      "download_url": "https://ndownloader.figshare.com/files/35133781"
+    },
+    {
+      "id": 35133784,
+      "name": "p2_5StridesData.mat",
+      "size": 72750742,
+      "computed_md5": "d54c554b996c4a4f75d6a3679e6ab5f4",
+      "download_url": "https://ndownloader.figshare.com/files/35133784"
+    },
+    {
+      "id": 35133787,
+      "name": "p3_5StridesData.mat",
+      "size": 79983655,
+      "computed_md5": "1f78c7e8dfe5f32d6bc419758adf074e",
+      "download_url": "https://ndownloader.figshare.com/files/35133787"
+    },
+    {
+      "id": 35133790,
+      "name": "p4_5StridesData.mat",
+      "size": 76299316,
+      "computed_md5": "de9fb8eccba05577f27af85199d68167",
+      "download_url": "https://ndownloader.figshare.com/files/35133790"
+    },
+    {
+      "id": 35133793,
+      "name": "p5_5StridesData.mat",
+      "size": 78796775,
+      "computed_md5": "cd6b539dc40a3813caa85467a0ed3a84",
+      "download_url": "https://ndownloader.figshare.com/files/35133793"
+    },
+    {
+      "id": 35133796,
+      "name": "p6_5StridesData.mat",
+      "size": 93280421,
+      "computed_md5": "69ef6bc41aea8066577c7a7cc4b9863b",
+      "download_url": "https://ndownloader.figshare.com/files/35133796"
+    },
+    {
+      "id": 35133799,
+      "name": "p7_5StridesData.mat",
+      "size": 84338974,
+      "computed_md5": "0dc9b46111c412feec9739ae2b27c36c",
+      "download_url": "https://ndownloader.figshare.com/files/35133799"
+    },
+    {
+      "id": 35133802,
+      "name": "p8_5StridesData.mat",
+      "size": 84385680,
+      "computed_md5": "be4111ef4b966177dc618ef3906d6d4e",
+      "download_url": "https://ndownloader.figshare.com/files/35133802"
+    },
+    {
+      "id": 35133805,
+      "name": "p9_5StridesData.mat",
+      "size": 78093776,
+      "computed_md5": "205642340d52109ce2cf8d84876b6765",
+      "download_url": "https://ndownloader.figshare.com/files/35133805"
+    }
+  ],
+  "alignment_file": {
+    "name": "5strides_heelstrikes.mat",
+    "size": 4023,
+    "sha256": "b73c477acbd329103c3382690ef5f9fdc6f4502fb7edb0ffee45cdccd0700458",
+    "download_url": "https://raw.githubusercontent.com/timvanderzee/human-walking-biomechanics/main/5strides_heelstrikes.mat"
+  }
+}
