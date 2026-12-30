@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evolution · Сценарий ходьбы Homo naledi</title>
+  <link rel="stylesheet" href="lab.css">
+  <script defer src="body.js"></script>
+  <script defer src="walk.js"></script>
+  <script defer src="vendor/three.min.js"></script>
+  <script defer src="scene.js"></script>
+  <script defer src="naledi.js"></script>
+</head>
+<body>
+<header class="mast"><a class="brand" href="./">EVOLUTION</a><nav><a href="./">Реконструкция по фото</a><a href="https://github.com/fraq/evolution">GitHub</a></nav></header>
+<main>
+  <h1>Homo naledi · сценарий ходьбы</h1>
+  <p class="lead">Как выглядел бы шаг при этих пропорциях ног? Поверните скелет, запустите ходьбу и измените длину бедра.</p>
+  <div class="workspace">
+    <section class="panel studio">
+      <div id="viewport"><p id="webgl-message" hidden>Откройте страницу в браузере с поддержкой WebGL 2.</p></div>
+      <div class="row tools"><button id="front">Спереди</button><button id="side">Сбоку</button><button id="oblique">Под углом</button></div>
+      <div class="row tools"><button id="play">Пуск</button><button id="stand">Стойка</button><input id="phase" aria-label="Фаза шага" type="range" min="0" max="1000" value="0"><output id="phase-label">0%</output></div>
+    </section>
+    <section class="panel">
+      <h2>Пропорции</h2>
+      <p class="note"><strong>Опора на находку.</strong> Длина большеберцовой кости U.W. 101-484 из Диналеди оценена в 325 мм. На модели обе голени выделены зелёным и имеют условное расстояние 320 мм между суставами. Длина кости и расстояние между суставами различаются. <a href="https://elifesciences.org/articles/09560/figures#fig10">Описание находки</a></p>
+      <label class="row" for="thigh">Тазобедренный сустав — колено <output id="thigh-label">350 мм</output></label>
+      <input id="thigh" type="range" min="290" max="410" step="5" value="350" aria-describedby="thigh-note">
+      <p id="thigh-note" class="note">350 мм — выбранный для демонстрации размер. Ползунок меняет его с 290 до 410 мм, чтобы сравнить шаг при разных пропорциях. Это диапазон сценариев.</p>
+      <h2>Как построено движение</h2>
+      <p class="note">Все сетки, включая череп и выделенные голени, взяты из шаблона современного человека. Базовый масштаб шаблона — 83%. Длины ног и расстояние между центрами тазобедренных суставов (135 мм) заданы отдельно. Череп LES1 и фрагменты с фотографий в сетку не включены.</p>
+      <p class="note">Анимация переносит усреднённые направления сегментов при ходьбе девяти современных людей. Это кинематическая демонстрация. Силы опоры, мышечное управление и устойчивость Homo naledi здесь не рассчитаны.</p>
+    </section>
+  </div>
+  <footer>
+    <p>Геометрия адаптирована из <a href="https://github.com/google-deepmind/mujoco_menagerie/tree/main/ms_human_700">MS-Human-700</a> (<a href="vendor/MS-Human-700-LICENSE.txt">Apache 2.0</a>). Данные ходьбы — <a href="https://doi.org/10.6084/m9.figshare.16530939.v4">Mundinger и van der Zee</a> (CC BY 4.0).</p>
+  </footer>
+</main>
+</body>
+</html>

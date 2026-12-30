@@ -62,9 +62,7 @@ def skeleton():
             continue
         name = model.body(int(g.bodyid[0])).name
         stem, _, side = name.rpartition('_')
-        if stem == 'femur':  # Replaced by a surface fitted to the visible profile.
-            continue
-        section = {'hand':'forearm', 'ulna':'forearm', 'radius':'forearm',
+        section = {'femur':'femur', 'hand':'forearm', 'ulna':'forearm', 'radius':'forearm',
                    'proximal_row':'forearm', 'humerus':'arm', 'tibia':'shank',
                    'patella':'patella', 'talus':'foot', 'calcn':'foot', 'toes':'foot'}.get(stem)
         key = section+'_'+side if section else ('pelvis' if name in ('pelvis','sacrum') else 'torso')
@@ -80,7 +78,8 @@ def skeleton():
         starts = np.cumsum([0]+[len(v) for v,_ in items])[:-1]
         meshes[key] = packed(np.vstack([v for v,_ in items]),
                              np.vstack([f+s for s,(_,f) in zip(starts,items)]))
-    write('body.js','bodyTemplate',dict(points=points, parts=meshes, revision=VERSION),
+    femora = {side:meshes.pop('femur_'+side) for side in ['r','l']}
+    write('body.js','bodyTemplate',dict(points=points, parts=meshes, femora=femora, revision=VERSION),
           'Adapted MS-Human-700, LNS Group via MuJoCo Menagerie. Reduced, reoriented, regrouped. Apache 2.0, see vendor/MS-Human-700-LICENSE.txt.')
     print('MS-Human-700', len(meshes), 'mesh groups')
 

@@ -44,6 +44,7 @@ window.EvolutionScene = function (host) {
   }
   const anchor = Object.fromEntries(Object.entries(bodyTemplate.points).map(([k,v])=>[k,vec(v)]));
   const parts = {};
+  const defaultShankColor=0xdbc9a0;
   const color = key => /^(pelvis|shank)/.test(key) ? 0xdbc9a0 : 0xabb9b8;
   for (const [key,data] of Object.entries(bodyTemplate.parts)) {
     parts[key] = unpack(data,color(key));
@@ -120,9 +121,22 @@ window.EvolutionScene = function (host) {
     object.geometry.dispose();
     object.material.dispose();
   }
+  function setTemplate(dimensions) {
+    for (const [i,side] of ['r','l'].entries()) {
+      if(thighMeshes[i]) continue;
+      const object=unpack(bodyTemplate.femora[side],0xabb9b8);
+      const hip=anchor['hip_'+side],knee=anchor['knee_'+side];
+      stand.add(object);
+      thighMeshes.push({object,hip,axis:direction(hip,knee),length:hip.distanceTo(knee)});
+    }
+    lengths=dimensions;
+    scale=dimensions.scale;
+    for(const side of ['r','l']) parts['shank_'+side].material.color.setHex(0x74c9b2);
+  }
   function set(result, reference) {
     for (const item of thighMeshes) remove(stand,item.object);
     while(evidence.children.length)remove(evidence,evidence.children[0]);
+    for(const side of ['r','l']) parts['shank_'+side].material.color.setHex(defaultShankColor);
     const metres = result.height === null ? .44 : result.height / 1000;
     const measure = name => result.selected[name] * (result.height === null ? metres : .001);
     lengths = {hip:measure('hip_width'), thigh:measure('thigh'),shank:measure('shank')};
@@ -153,5 +167,5 @@ window.EvolutionScene = function (host) {
     }
     render();
   }
-  return {set,show,frame,orient,clear(){ stand.visible=evidence.visible=floor.visible=false; render(); }};
+  return {set,setTemplate,show,frame,orient,clear(){ stand.visible=evidence.visible=floor.visible=false; render(); }};
 };
